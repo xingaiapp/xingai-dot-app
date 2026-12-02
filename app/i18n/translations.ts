@@ -298,6 +298,8 @@ const translations = {
     appsWatchLead4:
       "Three more jobs for the same homepage: it fixed a bowl of ramen, picked a date-night outfit, then ran a paper ledger — and halted it at -47.12%. Filmed from real runs; the paper account is research only, not real money and not advice.",
     appsWatchPlay: "Play video",
+    appsWatchCaption1:
+      "One homepage made three real decisions on camera: it reordered my burger, banned my hoodie, and sent me under the sink. Filmed live on screen.",
     appsWatchViewGrid: "Grid",
     appsWatchViewColumn: "Column",
     appsWatchViewLabel: "View",
@@ -755,6 +757,8 @@ const translations = {
     appsWatchLead4:
       "同一個首頁再接三個任務：修好一碗拉麵、挑好約會夜穿搭，再跑一份紙上帳本——最後在 -47.12% 把它停了下來。全程真實實跑拍攝；紙上帳戶只作研究，不是真錢、也不是建議。",
     appsWatchPlay: "播放影片",
+    appsWatchCaption1:
+      "同一個首頁，三個真實決定——它重排了我的漢堡、禁了我的連帽衫，還把我派去水槽底下。畫面當場實錄。",
     appsWatchViewGrid: "格狀",
     appsWatchViewColumn: "單欄",
     appsWatchViewLabel: "檢視方式",
@@ -1208,6 +1212,8 @@ const translations = {
     appsWatchLead4:
       "같은 홈페이지에 세 가지 일을 더 맡겼습니다. 라멘 한 그릇을 고치고, 데이트 나이트 옷차림을 고른 뒤, 페이퍼 원장을 돌렸습니다 — 그리고 -47.12%에서 멈췄습니다. 실제 실행을 촬영했습니다. 페이퍼 계정은 리서치용일 뿐, 실제 돈이 아니고 조언도 아닙니다.",
     appsWatchPlay: "동영상 재생",
+    appsWatchCaption1:
+      "하나의 홈페이지가 카메라 앞에서 세 가지 결정을 내렸습니다 — 버거 순서를 바꾸고, 후드티를 금지하고, 싱크대 밑으로 보냈습니다. 화면 그대로 실시간 촬영했습니다.",
     appsWatchViewGrid: "그리드",
     appsWatchViewColumn: "1열",
     appsWatchViewLabel: "보기 방식",
