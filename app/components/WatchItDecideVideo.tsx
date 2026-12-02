@@ -33,6 +33,11 @@ export default function WatchItDecideVideo({ videoId, title, playLabel }: Props)
     );
   }
 
+  // Poster is built from the video title, not YouTube's auto thumbnail: those are 16:9 zoomed
+  // screen grabs, which get cropped into this 9:16 box and cut text mid-word.
+  const [headline, ...rest] = title.split(" — ");
+  const sub = rest.join(" — ");
+
   return (
     <button
       type="button"
@@ -40,18 +45,16 @@ export default function WatchItDecideVideo({ videoId, title, playLabel }: Props)
       onClick={() => setPlaying(true)}
       aria-label={`${playLabel}: ${title}`}
     >
-      <img
-        className="watch-facade__thumb"
-        src={`https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`}
-        alt={title}
-        loading="lazy"
-      />
+      <span className="watch-facade__poster" aria-hidden="true">
+        <span className="watch-facade__eyebrow">Watch It Decide</span>
+        <span className="watch-facade__headline">{headline}</span>
+        {sub ? <span className="watch-facade__sub">{sub}</span> : null}
+      </span>
       <span className="watch-facade__play" aria-hidden="true">
         <svg viewBox="0 0 24 24" className="watch-facade__play-icon">
           <path d="M8 5v14l11-7z" />
         </svg>
       </span>
-      <span className="watch-facade__title">{title}</span>
     </button>
   );
 }
