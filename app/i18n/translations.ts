@@ -298,6 +298,9 @@ const translations = {
     appsWatchLead4:
       "Three more jobs for the same homepage: it fixed a bowl of ramen, picked a date-night outfit, then ran a paper ledger — and halted it at -47.12%. Filmed from real runs; the paper account is research only, not real money and not advice.",
     appsWatchPlay: "Play video",
+    appsWatchViewGrid: "Grid",
+    appsWatchViewColumn: "Column",
+    appsWatchViewLabel: "View",
     appsLead:
       "Start with flagship Invest AI, then daily decisions (Travel, Cook, Wear). Passive Income and the Tech Blog are also live — demos and coming-soon sit below.",
     appViewDetails: "View details",
@@ -752,6 +755,9 @@ const translations = {
     appsWatchLead4:
       "同一個首頁再接三個任務：修好一碗拉麵、挑好約會夜穿搭，再跑一份紙上帳本——最後在 -47.12% 把它停了下來。全程真實實跑拍攝；紙上帳戶只作研究，不是真錢、也不是建議。",
     appsWatchPlay: "播放影片",
+    appsWatchViewGrid: "格狀",
+    appsWatchViewColumn: "單欄",
+    appsWatchViewLabel: "檢視方式",
     appsLead:
       "先看旗艦 Invest AI，再看日常決策（Travel、Cook、Wear）。Passive Income 與 Tech Blog 也已上線——演示與即將推出在下方。",
     appViewDetails: "檢視詳情",
@@ -1202,6 +1208,9 @@ const translations = {
     appsWatchLead4:
       "같은 홈페이지에 세 가지 일을 더 맡겼습니다. 라멘 한 그릇을 고치고, 데이트 나이트 옷차림을 고른 뒤, 페이퍼 원장을 돌렸습니다 — 그리고 -47.12%에서 멈췄습니다. 실제 실행을 촬영했습니다. 페이퍼 계정은 리서치용일 뿐, 실제 돈이 아니고 조언도 아닙니다.",
     appsWatchPlay: "동영상 재생",
+    appsWatchViewGrid: "그리드",
+    appsWatchViewColumn: "1열",
+    appsWatchViewLabel: "보기 방식",
     appsLead:
       "플래그십 Invest AI부터, 그다음 일상 결정(Travel, Cook, Wear). Passive Income과 Tech Blog도 라이브 — 데모와 출시 예정은 아래에 있습니다.",
     appViewDetails: "\uc790\uc138\ud788 \ubcf4\uae30",

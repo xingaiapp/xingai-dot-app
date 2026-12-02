@@ -13,6 +13,7 @@ import {
 } from "../../../data/apps";
 import AppIcon from "../../../components/AppIcon";
 import WatchItDecideVideo from "../../../components/WatchItDecideVideo";
+import WatchGallery from "../../../components/WatchGallery";
 import AppDemoScreenshot from "../../../components/AppDemoScreenshot";
 import { appsCatalogFaqHeading, appsCatalogFaqItems } from "../../../lib/static-faq-schema";
 
@@ -128,35 +129,39 @@ export default function AppsPage() {
           {t("appsWatchHeading")}
         </h2>
         <p className="apps-watch__lead">{t("appsWatchLead")}</p>
-        <WatchItDecideVideo
-          videoId="DIAYAAdVMUo"
-          title="One Homepage, Three Decisions — It Reordered My Burger, Banned My Hoodie, Sent Me Under the Sink"
-          playLabel={t("appsWatchPlay")}
-        />
-        <p className="apps-watch__lead apps-watch__lead--second">
-          {t("appsWatchLead2")}
-        </p>
-        <WatchItDecideVideo
-          videoId="Z6UyXsnom3A"
-          title="I Gave One Homepage Three Jobs — One Failed Live, One Banned My Mornings"
-          playLabel={t("appsWatchPlay")}
-        />
-        <p className="apps-watch__lead apps-watch__lead--third">
-          {t("appsWatchLead3")}
-        </p>
-        <WatchItDecideVideo
-          videoId="NuxLP51Vr-8"
-          title="I Gave One Decision Agent Three Goals — It Handed One Answer Back Twice"
-          playLabel={t("appsWatchPlay")}
-        />
-        <p className="apps-watch__lead apps-watch__lead--fourth">
-          {t("appsWatchLead4")}
-        </p>
-        <WatchItDecideVideo
-          videoId="BqiTQF1k7Zs"
-          title="I Gave One Homepage Three Jobs — Its Paper Account Was Halted at -47%"
-          playLabel={t("appsWatchPlay")}
-        />
+        <WatchGallery>
+          <div className="watch-item">
+            <WatchItDecideVideo
+              videoId="DIAYAAdVMUo"
+              title="One Homepage, Three Decisions — It Reordered My Burger, Banned My Hoodie, Sent Me Under the Sink"
+              playLabel={t("appsWatchPlay")}
+            />
+          </div>
+          <div className="watch-item">
+            <WatchItDecideVideo
+              videoId="Z6UyXsnom3A"
+              title="I Gave One Homepage Three Jobs — One Failed Live, One Banned My Mornings"
+              playLabel={t("appsWatchPlay")}
+            />
+            <p className="watch-item__caption">{t("appsWatchLead2")}</p>
+          </div>
+          <div className="watch-item">
+            <WatchItDecideVideo
+              videoId="NuxLP51Vr-8"
+              title="I Gave One Decision Agent Three Goals — It Handed One Answer Back Twice"
+              playLabel={t("appsWatchPlay")}
+            />
+            <p className="watch-item__caption">{t("appsWatchLead3")}</p>
+          </div>
+          <div className="watch-item">
+            <WatchItDecideVideo
+              videoId="BqiTQF1k7Zs"
+              title="I Gave One Homepage Three Jobs — Its Paper Account Was Halted at -47%"
+              playLabel={t("appsWatchPlay")}
+            />
+            <p className="watch-item__caption">{t("appsWatchLead4")}</p>
+          </div>
+        </WatchGallery>
       </section>
 
       <nav className="apps-jump" aria-label={t("appsJumpLabel")}>

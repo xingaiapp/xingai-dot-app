@@ -7204,12 +7204,96 @@ html[data-theme="dark"] .go-logo--dark {
   margin-top: 2rem;
 }
 
+/* Grid / column switch */
+.watch-view {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin: 0 0 1rem;
+  padding: 0.25rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.watch-view__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.watch-view__btn[aria-pressed="true"] {
+  background: var(--ink-strong);
+  color: var(--page-bg);
+}
+
+.watch-gallery {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.watch-gallery[data-view="grid"] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (min-width: 900px) {
+  .watch-gallery[data-view="grid"] {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.watch-gallery[data-view="column"] {
+  grid-template-columns: minmax(0, 22rem);
+  gap: 2rem;
+}
+
+.watch-item__caption {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* In the grid the long captions are trimmed; the column view shows them in full. */
+.watch-gallery[data-view="grid"] .watch-item__caption {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.85rem;
+}
+
+.watch-gallery[data-view="grid"] .watch-facade__headline {
+  font-size: clamp(1rem, 2.4vw, 1.35rem);
+}
+
+.watch-gallery[data-view="grid"] .watch-facade__sub {
+  font-size: 0.8rem;
+}
+
+.watch-gallery[data-view="grid"] .watch-facade__poster {
+  gap: 0.6rem;
+  padding: 1.1rem 0.9rem 4.2rem;
+}
+
+.watch-gallery[data-view="grid"] .watch-facade__play-icon {
+  width: 3rem;
+  height: 3rem;
+  padding: 0.75rem;
+}
+
 .watch-facade {
   position: relative;
   display: block;
-  width: min(22rem, 100%);
+  width: 100%;
   aspect-ratio: 9 / 16;
-  margin: 0 auto;
+  margin: 0;
   padding: 0;
   overflow: hidden;
   border: 1px solid var(--line);
