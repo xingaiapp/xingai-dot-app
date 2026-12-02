@@ -7224,18 +7224,52 @@ html[data-theme="dark"] .go-logo--dark {
   cursor: default;
 }
 
-.watch-facade__thumb {
+.watch-facade__poster {
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  opacity: 0.85;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem 1.5rem 5.5rem;
+  background:
+    radial-gradient(120% 70% at 100% 0%, rgba(77, 148, 255, 0.4), transparent 60%),
+    radial-gradient(90% 60% at 0% 100%, rgba(139, 92, 246, 0.28), transparent 65%),
+    linear-gradient(180deg, #11152a, #0a0c18);
+  color: #fff;
+}
+
+.watch-facade__eyebrow {
+  align-self: flex-start;
+  padding: 0.3rem 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #cfe0ff;
+}
+
+.watch-facade__headline {
+  font-size: clamp(1.6rem, 7vw, 2rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+.watch-facade__sub {
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .watch-facade__play {
   position: absolute;
-  inset: 0;
+  left: 0;
+  right: 0;
+  bottom: 1.5rem;
   display: grid;
   place-items: center;
 }
@@ -7249,19 +7283,6 @@ html[data-theme="dark"] .go-logo--dark {
   fill: #0a0c1b;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
   box-sizing: border-box;
-}
-
-.watch-facade__title {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 2.5rem 1rem 1rem;
-  background: linear-gradient(transparent, rgba(0, 0, 0, 0.82));
-  color: #fff;
-  font-size: 0.95rem;
-  font-weight: 600;
-  line-height: 1.4;
 }
 
 .watch-facade__frame {
