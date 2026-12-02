@@ -136,6 +136,7 @@ export default function AppsPage() {
               title="One Homepage, Three Decisions — It Reordered My Burger, Banned My Hoodie, Sent Me Under the Sink"
               playLabel={t("appsWatchPlay")}
             />
+            <p className="watch-item__caption">{t("appsWatchCaption1")}</p>
           </div>
           <div className="watch-item">
             <WatchItDecideVideo
