@@ -1610,6 +1610,10 @@ html[data-theme="dark"] .lang-menu {
   --product-accent: #ff6b88;
 }
 
+.product-card--deallp {
+  --product-accent: #d97706;
+}
+
 .product-card:hover {
   z-index: 1;
   border-color: color-mix(in srgb, var(--product-accent, var(--blue)) 55%, transparent);
@@ -7251,6 +7255,10 @@ html[data-theme="dark"] .go-logo--dark {
 .watch-gallery[data-view="column"] {
   grid-template-columns: minmax(0, 22rem);
   gap: 2rem;
+}
+
+.detail-watch {
+  max-width: 21rem;
 }
 
 .watch-item__caption {

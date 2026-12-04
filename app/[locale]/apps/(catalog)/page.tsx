@@ -138,30 +138,6 @@ export default function AppsPage() {
             />
             <p className="watch-item__caption">{t("appsWatchCaption1")}</p>
           </div>
-          <div className="watch-item">
-            <WatchItDecideVideo
-              videoId="Z6UyXsnom3A"
-              title="I Gave One Homepage Three Jobs — One Failed Live, One Banned My Mornings"
-              playLabel={t("appsWatchPlay")}
-            />
-            <p className="watch-item__caption">{t("appsWatchLead2")}</p>
-          </div>
-          <div className="watch-item">
-            <WatchItDecideVideo
-              videoId="NuxLP51Vr-8"
-              title="I Gave One Decision Agent Three Goals — It Handed One Answer Back Twice"
-              playLabel={t("appsWatchPlay")}
-            />
-            <p className="watch-item__caption">{t("appsWatchLead3")}</p>
-          </div>
-          <div className="watch-item">
-            <WatchItDecideVideo
-              videoId="BqiTQF1k7Zs"
-              title="I Gave One Homepage Three Jobs — Its Paper Account Was Halted at -47%"
-              playLabel={t("appsWatchPlay")}
-            />
-            <p className="watch-item__caption">{t("appsWatchLead4")}</p>
-          </div>
         </WatchGallery>
       </section>
 

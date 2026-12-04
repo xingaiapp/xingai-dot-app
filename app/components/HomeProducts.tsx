@@ -5,7 +5,7 @@ import type { TranslationKey } from "../i18n/translations";
 import AppIcon from "./AppIcon";
 
 type ProductSite = {
-  id: "invest" | "travel" | "cook" | "wear";
+  id: "invest" | "travel" | "cook" | "wear" | "deallp";
   name: string;
   domain: string;
   href: string;
@@ -51,6 +51,15 @@ const productSites: ProductSite[] = [
     icon: "/outfit-ai-icon.png",
     iconDark: "/outfit-ai-icon-dark.png",
     lineKey: "productWearLine",
+  },
+  {
+    id: "deallp",
+    name: "DealLP",
+    domain: "deallp.com",
+    href: "https://deallp.com",
+    icon: "/deallp-icon.png",
+    iconDark: "/deallp-icon.png",
+    lineKey: "productDealLPLine",
   },
 ];
 

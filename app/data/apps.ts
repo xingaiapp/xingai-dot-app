@@ -1,4 +1,4 @@
-import type { Locale } from "../i18n/translations";
+import type { Locale, TranslationKey } from "../i18n/translations";
 
 export type AppFeature = {
   name: string;
@@ -53,6 +53,8 @@ export type AppData = {
   earlyAccess?: boolean;
   /** Hide from the homepage shelf (still listed in /apps catalog). */
   hideFromHome?: boolean;
+  /** Watch It Decide film featuring this product, embedded on its detail page (ADR-0024). */
+  watchVideo?: { id: string; title: string; captionKey: TranslationKey };
 };
 
 type LocalizedAppCopy = Partial<
@@ -191,6 +193,11 @@ export const apps: AppData[] = [
   },
   {
     slug: "routine-ai",
+    watchVideo: {
+      id: "Z6UyXsnom3A",
+      title: "I Gave One Homepage Three Jobs — One Failed Live, One Banned My Mornings",
+      captionKey: "appsWatchLead2",
+    },
     name: "XingAI Routine AI",
     tagline: "Live Better",
     icon: "/routine-ai-icon.png",
@@ -883,6 +890,11 @@ export const apps: AppData[] = [
   },
   {
     slug: "decision-agent",
+    watchVideo: {
+      id: "NuxLP51Vr-8",
+      title: "I Gave One Decision Agent Three Goals — It Handed One Answer Back Twice",
+      captionKey: "appsWatchLead3",
+    },
     name: "XingAI Decision Agent",
     tagline: "Outcome In. Decision Out.",
     icon: "/decision-agent-icon.svg",
@@ -962,6 +974,11 @@ export const apps: AppData[] = [
   },
   {
     slug: "performance-sim",
+    watchVideo: {
+      id: "BqiTQF1k7Zs",
+      title: "I Gave One Homepage Three Jobs — Its Paper Account Was Halted at -47%",
+      captionKey: "appsWatchLead4",
+    },
     name: "Performance Sim",
     tagline: "Simulate Rules",
     icon: "/performance-sim-icon.png",

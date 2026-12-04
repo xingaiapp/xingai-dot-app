@@ -254,6 +254,15 @@ export default function Footer() {
               <span>XingAI Wear</span>
             </a>
             <a
+              href="https://deallp.com"
+              className="footer-resource-link"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <FooterLinkIcon name="systems" />
+              <span>DealLP</span>
+            </a>
+            <a
               href="https://home.xingai.app"
               className="footer-resource-link"
               rel="noopener noreferrer"

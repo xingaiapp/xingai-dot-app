@@ -9,6 +9,7 @@ import { useTranslation } from "../../../i18n/LanguageContext";
 import { getLocalizedAppBySlug } from "../../../data/apps";
 import AppIcon from "../../../components/AppIcon";
 import AppDemoScreenshot from "../../../components/AppDemoScreenshot";
+import WatchItDecideVideo from "../../../components/WatchItDecideVideo";
 
 const statusLabel: Record<string, string> = {
   shipped: "Shipped",
@@ -141,6 +142,23 @@ export default function AppDetailPage() {
                 <p className="glance-value">{app.bestFor}</p>
               </div>
             )}
+          </div>
+        </section>
+      )}
+
+      {/* Watch It Decide film featuring this product (ADR-0024) */}
+      {app.watchVideo && (
+        <section className="detail-section" aria-labelledby="watch-heading">
+          <h2 id="watch-heading" className="detail-heading">
+            {t("appsWatchHeading")}
+          </h2>
+          <div className="detail-watch">
+            <WatchItDecideVideo
+              videoId={app.watchVideo.id}
+              title={app.watchVideo.title}
+              playLabel={t("appsWatchPlay")}
+            />
+            <p className="watch-item__caption">{t(app.watchVideo.captionKey)}</p>
           </div>
         </section>
       )}
