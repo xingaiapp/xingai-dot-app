@@ -15,6 +15,7 @@ export const STATIC_CONTENT_DATES: Record<string, Date> = {
   "/team": new Date("2026-11-04T18:49:55Z"), // 000981b (2026-11-04): team.ts copy 'claim' -> 'statement' (ADR-0204)
   "/agent-team": new Date("2026-11-09T22:58:37Z"), // PR #53 (2026-11-09): EN title/desc trimmed
   "/about": new Date("2026-10-05T14:14:43Z"),
+  "/partners": new Date("2026-12-06T17:10:00Z"), // ADR-0442 (2026-12-06): /partners page launched (framework only, partner list empty pending verification)
   "/contact": new Date("2026-10-08T01:25:47Z"),
   "/engineering": new Date("2026-11-04T18:49:55Z"), // 000981b (2026-11-04): engOpenPocs copy 'claims' -> 'statement' (ADR-0204)
   "/services": new Date("2026-10-02T01:30:53Z"),

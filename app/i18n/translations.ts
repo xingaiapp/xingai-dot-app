@@ -192,6 +192,27 @@ const translations = {
     aboutStoryLink: "How XingAI turns ideas into products",
     aboutTeamPosterAlt:
       "XingAI team poster: Xing above five leaders with their nicknames \u2014 Joker (sharpest tongue), Sweetie (best at charming), Lady Bull (best at chasing blame), Second Master (scapegoat + intel) and Hua An (code brush).",
+    navPartners: "Partners",
+
+    // Partners
+    partnersHeading: "Partners",
+    partnersLead:
+      "Some of the sharpest feedback on our products comes from people outside XingAI. This page credits the testers, reviewers, and content partners who help us find what is broken \u2014 and fix it.",
+    partnersHowHeading: "How partnering works",
+    partnersHowText:
+      "Try our tools hard. Break them if you can. If you test a XingAI product, review it, or make content about it and send us findings we can check, we credit you here by name, with a short introduction and a link. What each partner provides, and what they receive in return, is agreed case by case, in writing, before anything is published.",
+    partnersCheckHeading: "Verified before listed",
+    partnersCheckText:
+      "Nobody gets listed on the strength of a pitch. The work comes first: we reproduce the bug, rerun the test cases, or check the content ourselves. Only work that holds up earns a listing, and the partner approves the listing text before it goes live. If we cannot verify it, we do not publish it.",
+    partnersListHeading: "Our partners",
+    partnersListEmpty:
+      "Our first partners are being confirmed now. Once a partner's work has been delivered and verified, their name, a short introduction, and their link will appear here.",
+    partnersContactHeading: "Work with us",
+    partnersContactText:
+      "Found a real problem in one of our products? Want to test, review, or cover what we are building? Write to us \u2014 a few lines about what you found, or what you have in mind, is enough to start.",
+    partnersDisclosureHeading: "A note on these listings",
+    partnersDisclosureText:
+      "Partners named on this page provided services \u2014 testing, evaluation, or content \u2014 in exchange for this listing. A listing is a credit for work done, not a paid advertisement, and it is not an endorsement of a partner's other products or services. If the work behind a listing turns out not to hold up, we take the listing down.",
 
     // Story / ecosystem
     homeLoopHeading: "How XingAI works",
@@ -658,6 +679,27 @@ const translations = {
     aboutStoryLink: "XingAI 如何把想法變成產品",
     aboutTeamPosterAlt:
       "XingAI 團隊海報：星哥（神秘大Boss）在上，下面是五位負責人——至尊寶（嘴最硬）、小甜甜（最會哄人）、牛夫人（最會追責）、二當家（背鍋俠 + 情報員）和華安（最會寫碼）。",
+    navPartners: "合作夥伴",
+
+    // Partners
+    partnersHeading: "合作夥伴",
+    partnersLead:
+      "對我們產品最有用的意見，有些來自 XingAI 以外的人。這一頁就是用來鳴謝那些幫我們找出問題、並一起把它修好的人——測試者、評測者與內容合作方。",
+    partnersHowHeading: "合作怎麼進行",
+    partnersHowText:
+      "把我們的工具用力試，最好試到出問題。如果你測試、評測 XingAI 的產品，或為它做內容，並把我們能核實的發現交給我們，我們會在這裡以你的名字正式鳴謝，附一句介紹和你的連結。每位合作方提供什麼、換到什麼，逐案個別商談，並在任何內容公開前先以書面對齊。",
+    partnersCheckHeading: "先驗質，才掛名",
+    partnersCheckText:
+      "沒有人靠一份推銷就上榜。順序是先有工作：我們親自重現 bug、重跑用例、核對內容，站得住的工作才換到一筆掛名；掛名的文字也要先經合作方本人確認才上線。驗不過的，我們不公開。",
+    partnersListHeading: "合作方名單",
+    partnersListEmpty:
+      "首批合作方正在確認中。合作方的工作交付並通過我們的複核後，他的名字、一句介紹和連結會出現在這裡。",
+    partnersContactHeading: "跟我們合作",
+    partnersContactText:
+      "在我們的產品裡找到真問題？想測試、評測或報導我們在做的東西？寫信給我們——簡單幾句說清你找到什麼、或你想做什麼，就可以開始。",
+    partnersDisclosureHeading: "關於這份名單的說明",
+    partnersDisclosureText:
+      "本頁列名的合作方，是以測試、評測或內容等服務交換這一筆掛名。掛名是對已完成工作的鳴謝，不是付費廣告，也不構成我們對該合作方其他產品或服務的背書。若其工作事後被發現站不住，我們會把該筆移除。",
 
     homeLoopHeading: "XingAI 如何運轉",
     homeLoopLead: "一條脊樑把想法變成產品。在故事頁點開產品，可看 Who / What / Where / When / Why。",
@@ -1114,6 +1156,27 @@ const translations = {
     aboutStoryLink: "XingAI가 아이디어를 제품으로 만드는 방식",
     aboutTeamPosterAlt:
       "XingAI 팀 포스터: 싱게 아래 다섯 리더와 별명 \u2014 Joker(입이 제일 세다), Sweetie(달래기 달인), Lady Bull(추궁 달인), Second Master(총알받이 + 정보원), Hua An(코드 붓).",
+    navPartners: "\ud30c\ud2b8\ub108",
+
+    // Partners
+    partnersHeading: "\ud30c\ud2b8\ub108",
+    partnersLead:
+      "\uc6b0\ub9ac \uc81c\ud488\uc5d0 \ub300\ud55c \uac00\uc7a5 \ub0a0\uce74\ub85c\uc6b4 \ud53c\ub4dc\ubc31 \uc911 \uc77c\ubd80\ub294 XingAI \ubc16\uc758 \uc0ac\ub78c\ub4e4\uc5d0\uac8c\uc11c \uc635\ub2c8\ub2e4. \uc774 \ud398\uc774\uc9c0\ub294 \ubb34\uc5c7\uc774 \uace0\uc7a5 \ub0ac\ub294\uc9c0 \ucc3e\uace0 \ud568\uaed8 \uace0\uce58\ub294 \ub370 \ub3c4\uc6c0\uc744 \uc900 \ud14c\uc2a4\ud130, \ud3c9\uac00\uc790, \ucf58\ud150\uce20 \ud30c\ud2b8\ub108\uc5d0\uac8c \uac10\uc0ac\ub97c \uc804\ud558\ub294 \uacf3\uc785\ub2c8\ub2e4.",
+    partnersHowHeading: "\ud30c\ud2b8\ub108\uc2ed \uc9c4\ud589 \ubc29\uc2dd",
+    partnersHowText:
+      "\uc6b0\ub9ac \ub3c4\uad6c\ub97c \uac15\ud558\uac8c \uc368 \ubcf4\uc138\uc694. \uac00\ub2a5\ud558\uba74 \ub9dd\uac00\ub728\ub824 \ubcf4\uc138\uc694. XingAI \uc81c\ud488\uc744 \ud14c\uc2a4\ud2b8\ud558\uac70\ub098 \ud3c9\uac00\ud558\uac70\ub098, \uadf8\uc5d0 \ub300\ud55c \ucf58\ud150\uce20\ub97c \ub9cc\ub4e4\uace0 \uc6b0\ub9ac\uac00 \ud655\uc778\ud560 \uc218 \uc788\ub294 \ubc1c\uacac\uc744 \ubcf4\ub0b4 \uc8fc\uc2dc\uba74, \uc774\uacf3\uc5d0 \uc774\ub984\uacfc \uc9e7\uc740 \uc18c\uac1c, \ub9c1\ud06c\uc640 \ud568\uaed8 \uc815\uc2dd\uc73c\ub85c \uac10\uc0ac\ub97c \ud45c\ud569\ub2c8\ub2e4. \uac01 \ud30c\ud2b8\ub108\uac00 \ubb34\uc5c7\uc744 \uc81c\uacf5\ud558\uace0 \ubb34\uc5c7\uc744 \ubc1b\ub294\uc9c0\ub294 \uac74\ubcc4\ub85c \uac1c\ubcc4 \ud611\uc758\ud558\uba70, \uc5b4\ub5a4 \ub0b4\uc6a9\uc774\ub4e0 \uacf5\uac1c \uc804\uc5d0 \uc11c\uba74\uc73c\ub85c \uba3c\uc800 \ub9de\ucda5\ub2c8\ub2e4.",
+    partnersCheckHeading: "\uac80\uc99d\uc774 \uba3c\uc800, \uac8c\uc7ac\ub294 \uadf8\ub2e4\uc74c",
+    partnersCheckText:
+      "\uc81c\uc548\ub9cc\uc73c\ub85c \uc774 \uba85\ub2e8\uc5d0 \uc624\ub974\ub294 \uc0ac\ub78c\uc740 \uc5c6\uc2b5\ub2c8\ub2e4. \uc21c\uc11c\uc0c1 \uc77c\uc774 \uba3c\uc800\uc785\ub2c8\ub2e4. \uc6b0\ub9ac\uac00 \uc9c1\uc811 \ubc84\uadf8\ub97c \uc7ac\ud604\ud558\uace0, \ud14c\uc2a4\ud2b8 \ucf00\uc774\uc2a4\ub97c \ub2e4\uc2dc \ub3cc\ub9ac\uace0, \ucf58\ud150\uce20\ub97c \ud655\uc778\ud569\ub2c8\ub2e4. \uac80\uc99d\uc744 \ud1b5\uacfc\ud55c \uc791\uc5c5\ub9cc \uac8c\uc7ac\ub85c \uc774\uc5b4\uc9c0\uba70, \uac8c\uc7ac \ubb38\uad6c\ub294 \ud30c\ud2b8\ub108 \ubcf8\uc778\uc758 \ud655\uc778\uc744 \ubc1b\uc740 \ub4a4\uc5d0 \uc62c\ub77c\uac11\ub2c8\ub2e4. \ud655\uc778\ud560 \uc218 \uc5c6\uc73c\uba74 \uacf5\uac1c\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
+    partnersListHeading: "\ud30c\ud2b8\ub108 \uba85\ub2e8",
+    partnersListEmpty:
+      "\uccab \ud30c\ud2b8\ub108\ub4e4\uc744 \ud655\uc778\ud558\ub294 \uc911\uc785\ub2c8\ub2e4. \ud30c\ud2b8\ub108\uc758 \uc791\uc5c5\uc774 \uc804\ub2ec\ub418\uace0 \uc6b0\ub9ac\uc758 \uc7ac\ud655\uc778\uc744 \ud1b5\uacfc\ud558\uba74, \uc774\ub984\uacfc \uc9e7\uc740 \uc18c\uac1c, \ub9c1\ud06c\uac00 \uc774\uacf3\uc5d0 \ud45c\uc2dc\ub429\ub2c8\ub2e4.",
+    partnersContactHeading: "\ud568\uaed8 \uc77c\ud558\uae30",
+    partnersContactText:
+      "\uc6b0\ub9ac \uc81c\ud488\uc5d0\uc11c \uc9c4\uc9dc \ubb38\uc81c\ub97c \ucc3e\uc73c\uc168\ub098\uc694? \uc6b0\ub9ac\uac00 \ub9cc\ub4dc\ub294 \uac83\uc744 \ud14c\uc2a4\ud2b8\ud558\uac70\ub098 \ud3c9\uac00\ud558\uac70\ub098 \ub2e4\ub8e8\uace0 \uc2f6\uc73c\uc2e0\uac00\uc694? \uba54\uc77c\uc744 \ubcf4\ub0b4 \uc8fc\uc138\uc694. \ubb34\uc5c7\uc744 \ucc3e\uc558\ub294\uc9c0, \uc5b4\ub5a4 \uc0dd\uac01\uc744 \uac16\uace0 \uacc4\uc2e0\uc9c0 \uc9e7\uac8c \uc801\ub294 \uac83\ub9cc\uc73c\ub85c \uc2dc\uc791\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
+    partnersDisclosureHeading: "\uc774 \uba85\ub2e8\uc5d0 \ub300\ud55c \uc548\ub0b4",
+    partnersDisclosureText:
+      "\uc774 \ud398\uc774\uc9c0\uc5d0 \uc774\ub984\uc774 \uc624\ub978 \ud30c\ud2b8\ub108\ub294 \ud14c\uc2a4\ud2b8, \ud3c9\uac00, \ucf58\ud150\uce20 \ub4f1\uc758 \uc11c\ube44\uc2a4\ub97c \uc81c\uacf5\ud558\uace0 \uadf8 \ub300\uac00\ub85c \uc774 \uac8c\uc7ac\ub97c \ubc1b\uc558\uc2b5\ub2c8\ub2e4. \uac8c\uc7ac\ub294 \uc644\ub8cc\ub41c \uc791\uc5c5\uc5d0 \ub300\ud55c \uac10\uc0ac \ud45c\uc2dc\uc774\uba70 \uc720\ub8cc \uad11\uace0\uac00 \uc544\ub2c8\uace0, \ud574\ub2f9 \ud30c\ud2b8\ub108\uc758 \ub2e4\ub978 \uc81c\ud488\uc774\ub098 \uc11c\ube44\uc2a4\uc5d0 \ub300\ud55c \ubcf4\uc99d\ub3c4 \uc544\ub2d9\ub2c8\ub2e4. \ub4a4\uc5d0 \uc788\ub294 \uc791\uc5c5\uc774 \uc0ac\uc2e4\uc774 \uc544\ub2cc \uac83\uc73c\ub85c \ub4dc\ub7ec\ub098\uba74 \ud574\ub2f9 \uac8c\uc7ac\ub97c \ub0b4\ub9bd\ub2c8\ub2e4.",
 
     homeLoopHeading: "XingAI의 작동 방식",
     homeLoopLead: "하나의 척추로 아이디어가 제품이 됩니다. 스토리에서 제품을 열면 Who / What / Where / When / Why를 볼 수 있습니다.",

@@ -297,6 +297,10 @@ export default function Footer() {
               <FooterLinkIcon name="custom" />
               <span>{t("navServices")}</span>
             </Link>
+            <Link href={p("/partners")} className="footer-icon-link">
+              <FooterLinkIcon name="about" />
+              <span>{t("navPartners")}</span>
+            </Link>
             <Link href={p("/contact")} className="footer-icon-link">
               <FooterLinkIcon name="contact" />
               <span>{t("navContact")}</span>

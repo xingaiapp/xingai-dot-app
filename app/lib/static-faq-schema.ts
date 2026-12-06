@@ -4,7 +4,7 @@ import { getAgentTeamCopy } from "../data/agent-team";
 
 /**
  * FAQPage builders for the main site's static pages (about, story, team,
- * contact, services, engineering, pricing, apps catalog).
+ * contact, services, engineering, pricing, apps catalog, partners).
  *
  * AEO rule, same as travel city / cook recipe pages: every answer comes
  * from the page's own copy or data — the layout's meta description, the
@@ -99,6 +99,24 @@ export function buildContactFaq(locale: Locale, pageUrl: string, description: st
   return buildFaqPage(locale, pageUrl, [
     { q: q1, a: description },
     { q: q2, a: "contact@xingai.app" },
+  ]);
+}
+
+export function buildPartnersFaq(locale: Locale, pageUrl: string, description: string) {
+  const q: Record<Locale, [string, string]> = {
+    en: ["How does partnering with XingAI work?", "How does someone get listed as a XingAI partner?"],
+    zh: ["怎麼跟 XingAI 合作？", "怎樣才能列入 XingAI 的合作方名單？"],
+    ko: ["XingAI와 파트너십은 어떻게 진행되나요?", "XingAI 파트너 명단에 오르려면 어떻게 하나요?"],
+  };
+  const verify: Record<Locale, string> = {
+    en: "The work comes first: XingAI reproduces the bug, reruns the test cases, or checks the content itself. Only work that holds up earns a listing, and the partner approves the listing text before it goes live.",
+    zh: "先有工作：XingAI 親自重現 bug、重跑用例、核對內容，站得住的工作才換到一筆掛名，掛名文字也要先經合作方本人確認才上線。",
+    ko: "일이 먼저입니다. XingAI가 직접 버그를 재현하고, 테스트 케이스를 다시 돌리고, 콘텐츠를 확인합니다. 검증이 선 작업만 게재로 이어지며, 게재 문구는 파트너 본인의 확인을 받은 뒤에 올라갑니다.",
+  };
+  const [q1, q2] = q[locale];
+  return buildFaqPage(locale, pageUrl, [
+    { q: q1, a: description },
+    { q: q2, a: verify[locale] },
   ]);
 }
 

@@ -14,6 +14,7 @@ const staticPaths = [
   "/team",
   "/agent-team",
   "/about",
+  "/partners",
   "/contact",
   "/engineering",
   "/services",
