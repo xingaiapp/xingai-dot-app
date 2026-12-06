@@ -11,7 +11,9 @@ export type AgentAccess = "read-only" | "can-edit" | "gated";
 export type AgentMember = {
   id: string;
   access: AgentAccess;
-  /** Short duty line, EN — used verbatim in the structure diagram. */
+  /** Short duty line, EN — the English source string; the diagram and
+   *  cards render duty[locale] (the chart used to show dutyEn on every
+   *  locale, leaving it English-only on zh/ko pages). */
   dutyEn: string;
   duty: Record<Locale, string>;
 };

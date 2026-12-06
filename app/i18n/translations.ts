@@ -399,6 +399,7 @@ const translations = {
 
     // Shared
     backToHome: "Back to home",
+    skipToContent: "Skip to content",
 
     // Engineering practice
     engHeading: "Engineering practice",
@@ -854,6 +855,7 @@ const translations = {
     footerBuild:
       "面向日常生活的 AI 決策系統\u2014\u2014新演示與釋出將首先出現在這裡\u3002",
     backToHome: "返回首頁",
+    skipToContent: "跳到主要內容",
 
     // Services \u2014 Agent Security Assessment
 
@@ -1310,6 +1312,7 @@ const translations = {
     footerBuild:
       "\uc77c\uc0c1\uc744 \uc704\ud55c AI \uc758\uc0ac\uacb0\uc815 \uc2dc\uc2a4\ud15c\u2014\uc0c8 \ub370\ubaa8\uc640 \ub9b4\ub9ac\uc2a4\uac00 \uba3c\uc800 \uc774\uacf3\uc5d0 \uc62c\ub77c\uc635\ub2c8\ub2e4.",
     backToHome: "\ud648\uc73c\ub85c \ub3cc\uc544\uac00\uae30",
+    skipToContent: "\ubcf8\ubb38\uc73c\ub85c \uac74\ub108\ub6f0\uae30",
 
     // Services \u2014 Agent Security Assessment
 

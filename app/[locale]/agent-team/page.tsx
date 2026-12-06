@@ -26,7 +26,7 @@ export default function AgentTeamPage() {
 
       <figure className="at-diagram panel">
         <div className="at-diagram__scroll">
-          <AgentTeamDiagram />
+          <AgentTeamDiagram locale={locale} />
         </div>
         <figcaption className="at-diagram__caption">{copy.diagramCaption}</figcaption>
       </figure>
