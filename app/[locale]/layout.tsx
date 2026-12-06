@@ -13,6 +13,7 @@ import {
   pageAlternates,
 } from "../lib/localized-seo";
 import { defaultKeywords, siteUrl } from "../lib/site-seo";
+import translations from "../i18n/translations";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 import MobileBottomNav from "../components/MobileBottomNav";
@@ -111,7 +112,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <LocaleProviders locale={locale}>
           <MobileNavDrawerProvider>
             <a className="skip-link" href="#main-content">
-              Skip to content
+              {translations[locale].skipToContent}
             </a>
             <Header />
             <div className="page-wrap" id="main-content" tabIndex={-1}>

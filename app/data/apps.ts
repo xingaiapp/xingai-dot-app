@@ -1098,6 +1098,7 @@ const localizedAppCopy: Partial<
       canDo: "結合時間、地點、預算，決定現在吃什麼、怎麼吃、以及不選什麼。",
       bestFor: "想要冷靜的下一餐答案、不想做一週計劃的人。",
       clickTarget: "產品詳情、免費 Demo 和原始碼選項。",
+      screenshots: ["飲食決策流程"],
       features: [
         "Quick Decide + Ask Meal AI",
         "Scan Plate 拍照輸入",
@@ -1125,6 +1126,7 @@ const localizedAppCopy: Partial<
       canDo: "把已有食材變成一次做飯決策，而不是刷菜譜。",
       bestFor: "今晚要定一道菜、而不是挑一百道菜的忙碌家庭廚師。",
       clickTarget: "產品詳情與線上 Demo。",
+      screenshots: ["有什麼 → 確認 → 定一道菜 → 開做"],
       features: [
         "拍冰箱 → 確認食材清單",
         "輸入食材 + 幫我定一道",
@@ -1155,6 +1157,7 @@ const localizedAppCopy: Partial<
       canDo: "根據場景、天氣和風格語境推薦穿搭。",
       bestFor: "想更快、更有信心完成日常穿搭選擇的人。",
       clickTarget: "產品詳情和線上 Demo。",
+      screenshots: ["場合 → 穿搭推薦 → 決定"],
       features: ["AI 穿搭推薦", "天氣與場景語境", "模特效果預覽", "本地檔案與已儲存造型"],
       roadmap: ["AI 穿搭推薦", "信心優先的決策流程", "結合衣櫥的穿搭建議"],
     },
@@ -1166,6 +1169,7 @@ const localizedAppCopy: Partial<
       canDo: "生成現實可堅持的習慣節奏、下一步行動和溫和提醒。",
       bestFor: "想重建生活節奏，但不想被複雜效率系統壓住的人。",
       clickTarget: "產品詳情與免費 Demo。",
+      screenshots: ["語境 → 節奏 → 執行"],
       features: [
         "習慣語境輸入",
         "重點與頻率預設",
@@ -1195,6 +1199,7 @@ const localizedAppCopy: Partial<
       canDo: "透過 OCR、解釋和下一步建議分析 SAT 數學與閱讀寫作錯題。",
       bestFor: "想停止重複犯同類 SAT 錯題的學生。",
       clickTarget: "產品詳情和 sat.xingai.app 免費 Demo。",
+      screenshots: ["拍照 OCR → 錯題分析 → 學習計劃"],
       features: [
         "拍照 OCR 錄入錯題",
         "上傳截圖 OCR",
@@ -1444,6 +1449,7 @@ const localizedAppCopy: Partial<
       canDo: "圍繞作息、成長節點和下一步行動整理育兒決策。",
       bestFor: "想獲得溫和指導、減少資訊過載的父母。",
       clickTarget: "路線圖詳情和 Early Access 聯絡入口。",
+      screenshots: ["育兒指導流程"],
       features: ["年齡相關成長節點追蹤", "作息與日程建議", "溫和的下一步指引"],
       roadmap: ["年齡相關成長節點追蹤", "作息與日程建議", "公開預覽"],
     },
@@ -1584,6 +1590,7 @@ const localizedAppCopy: Partial<
       canDo: "閱讀 AI 產業鏈圖層、公開備案引用，並設定自己的研究閾值。",
       bestFor: "想先看結構和出處、再去爭論某一隻股票的自主投資者。",
       clickTarget: "產品詳情和線上 AI 產業鏈地圖。",
+      screenshots: ["AI 產業地圖"],
       features: [
         "AI 產業鏈地圖",
         "個股研究頁",
@@ -1613,6 +1620,7 @@ const localizedAppCopy: Partial<
       canDo: "\u7528\u4e0d\u540c\u898f\u5247\u8dd1\u4e00\u6b21\u7d19\u9762\u7e3e\u6548\u6a21\u64ec\u3002",
       bestFor: "\u60f3\u5148\u9a57\u8b49\u898f\u5247\uff0c\u518d\u6c7a\u5b9a\u8981\u4e0d\u8981\u7576\u6210\u771f\u7684\u8def\u7dda\u7684\u4eba\u3002",
       clickTarget: "\u958b\u555f lab.xingai.app \u7684\u7dda\u4e0a Demo\u3002",
+      screenshots: ["績效模擬總覽"],
     },
     "t-today": {
       tagline: "\u4eca\u65e5\u8a08\u5283",
@@ -1622,6 +1630,7 @@ const localizedAppCopy: Partial<
       canDo: "\u5f9e\u6301\u5009\u622a\u5716\u751f\u6210\u7d50\u69cb\u5316\u7684\u7576\u65e5\u8a08\u5283\u3002",
       bestFor: "\u60f3\u8981\u53ef\u91cd\u8907\u7684\u958b\u76e4\u524d\u6aa2\u67e5\u6e05\u55ae\u548c\u7b56\u7565\u8a08\u5283\u7684\u6d3b\u8e8d\u4ea4\u6613\u8005\u3002",
       clickTarget: "\u57fa\u790e\u529f\u80fd\u53ef\u76f4\u63a5\u5728 t.xingai.app \u4f7f\u7528\uff1bAI \u5206\u6790\u8acb\u514d\u8cbb\u7533\u8acb\u5167\u6e2c\u3002",
+      screenshots: ["每日計劃流程"],
     },
   },
   ko: {
@@ -1657,6 +1666,7 @@ const localizedAppCopy: Partial<
       canDo: "시간·장소·예산에 맞춰 지금 무엇을 먹을지, 어떻게 먹을지, 무엇을 거를지 정합니다.",
       bestFor: "주간 식단 계획 없이 차분한 다음 식사 답이 필요한 사람.",
       clickTarget: "제품 상세, 무료 데모, 소스 코드 옵션.",
+      screenshots: ["식사 결정 플로우"],
       features: [
         "Quick Decide + Ask Meal AI",
         "Scan Plate 사진 입력",
@@ -1684,6 +1694,7 @@ const localizedAppCopy: Partial<
       canDo: "이미 있는 재료로 요리 결정을 내립니다—레시피 탐색이 아닙니다.",
       bestFor: "오늘 저녁 한 가지를 빨리 정해야 하는 바쁜 홈쿡.",
       clickTarget: "제품 상세, 라이브 데모.",
+      screenshots: ["있는 재료 → 확인 → 한 가지 요리 결정 → 요리"],
       features: [
         "냉장고 스캔 → 재료 목록 확인",
         "재료 입력 + 정해 주세요",
@@ -1714,6 +1725,7 @@ const localizedAppCopy: Partial<
       canDo: "상황, 날씨, 스타일 맥락에 맞춰 의상을 추천합니다.",
       bestFor: "매일 더 빠르고 자신 있게 옷을 고르고 싶은 사람.",
       clickTarget: "제품 상세와 라이브 데모.",
+      screenshots: ["상황 → 스타일 추천 → 결정"],
       features: ["AI 의상 추천", "날씨와 상황 맥락", "데모 모델 미리보기", "로컬 프로필과 저장된 룩"],
       roadmap: ["AI 의상 추천", "확신 우선 결정 흐름", "옷장 기반 의상 제안"],
     },
@@ -1725,6 +1737,7 @@ const localizedAppCopy: Partial<
       canDo: "현실적인 습관 리듬, 다음 행동, 부드러운 알림을 만듭니다.",
       bestFor: "복잡한 생산성 시스템 없이 루틴을 다시 세우고 싶은 사람.",
       clickTarget: "제품 상세, 무료 데모.",
+      screenshots: ["맥락 → 리듬 → 실천"],
       features: [
         "습관 맥락 입력",
         "초점과 빈도 프리셋",
@@ -1754,6 +1767,7 @@ const localizedAppCopy: Partial<
       canDo: "OCR, 설명, 다음 단계를 통해 SAT 수학과 Reading & Writing 오답을 분석합니다.",
       bestFor: "같은 SAT 실수를 반복하지 않고 싶은 학생.",
       clickTarget: "제품 상세와 sat.xingai.app 무료 데모.",
+      screenshots: ["사진 OCR → 오답 분석 → 학습 계획"],
       features: [
         "사진 OCR 오답 캡처",
         "스크린샷 업로드 OCR",
@@ -2003,6 +2017,7 @@ const localizedAppCopy: Partial<
       canDo: "루틴, 성장 단계, 다음 행동을 중심으로 육아 결정을 정리합니다.",
       bestFor: "정보 과부하 없이 차분한 안내를 원하는 부모.",
       clickTarget: "로드맵 상세와 얼리 액세스 문의.",
+      screenshots: ["육아 가이드 플로우"],
       features: ["나이별 성장 단계 추적", "일정과 루틴 제안", "부드러운 다음 행동 안내"],
       roadmap: ["나이별 성장 단계 추적", "일정과 루틴 제안", "공개 프리뷰"],
     },
@@ -2143,6 +2158,7 @@ const localizedAppCopy: Partial<
       canDo: "AI 공급망 레이어와 공개 공시 인용을 읽고, 연구 임계값을 직접 설정합니다.",
       bestFor: "티커를 논하기 전에 구조와 출처를 원하는 자기주도 투자자.",
       clickTarget: "제품 상세와 라이브 AI 산업 지도.",
+      screenshots: ["AI 산업 지도"],
       features: [
         "AI 산업 지도",
         "티커 리서치 페이지",
@@ -2172,6 +2188,7 @@ const localizedAppCopy: Partial<
       canDo: "\ub2e4\ub978 \uaddc\uce59 \uc138\ud2b8\ub85c \uc885\uc774 \uc131\uacfc\ub97c \uc2dc\ubbac\ub808\uc774\uc158\ud569\ub2c8\ub2e4.",
       bestFor: "\uc2e4\uc804 \uc804\uc5d0 \uaddc\uce59\uc744 \uac80\uc99d\ud558\uace0 \uc2f6\uc740 \uc0ac\ub78c\uc5d0\uac8c \uc801\ud569\ud569\ub2c8\ub2e4.",
       clickTarget: "lab.xingai.app \ub77c\uc774\ube0c \ub370\ubaa8\ub97c \uc5f4\uc5b4\uc694.",
+      screenshots: ["성과 시뮬레이션 개요"],
     },
     "t-today": {
       tagline: "\uc624\ub298 \uacc4\ud68d",
@@ -2181,6 +2198,7 @@ const localizedAppCopy: Partial<
       canDo: "\ubcf4\uc720 \uc2a4\ud06c\ub9b0\uc0f7\uc744 \uad6c\uc870\ud654\ud558\uc5ec \uc624\ub298 \uacc4\ud68d\uc744 \uc0dd\uc131\ud569\ub2c8\ub2e4.",
       bestFor: "\uc7a5 \uc2dc\uc791 \uc804 \uccb4\ud06c\ub9ac\uc2a4\ud2b8\uc640 \uacc4\ud68d\uc744 \uc2b5\uad00\ud654\ud558\uace0 \uc2f6\uc740 \ud2b8\ub808\uc774\ub354\uc5d0\uac8c \uc801\ud569\ud569\ub2c8\ub2e4.",
       clickTarget: "\uae30\ubcf8 \uae30\ub2a5\uc740 t.xingai.app\uc5d0\uc11c \ubc14\ub85c \uc0ac\uc6a9\ud560 \uc218 \uc788\uace0, AI \ubd84\uc11d\uc740 \ubb34\ub8cc \uc5bc\ub9ac \uc561\uc138\uc2a4\ub97c \uc694\uccad\ud558\uc138\uc694.",
+      screenshots: ["일일 계획 플로우"],
     },
   },
 };
