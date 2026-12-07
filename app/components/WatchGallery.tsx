@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState, type ReactNode } from "react";
+import { Children, useEffect, useState, type ReactNode } from "react";
 import { useTranslation } from "../i18n/LanguageContext";
 
 type View = "grid" | "column";
@@ -14,6 +14,8 @@ const KEY = "xingai-watch-view";
 export default function WatchGallery({ children }: { children: ReactNode }) {
   const { t } = useTranslation();
   const [view, setView] = useState<View>("grid");
+  // One video needs no layout switch and reads best as a showcase row.
+  const single = Children.count(children) <= 1;
 
   useEffect(() => {
     try {
@@ -59,6 +61,7 @@ export default function WatchGallery({ children }: { children: ReactNode }) {
 
   return (
     <div>
+      {!single && (
       <div className="watch-view" role="group" aria-label={t("appsWatchViewLabel")}>
         {items.map(({ key, label, icon }) => (
           <button
@@ -74,7 +77,8 @@ export default function WatchGallery({ children }: { children: ReactNode }) {
           </button>
         ))}
       </div>
-      <div className="watch-gallery" data-view={view}>
+      )}
+      <div className="watch-gallery" data-view={single ? "column" : view}>
         {children}
       </div>
     </div>
