@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 
 type Props = {
   videoId: string;
@@ -33,11 +33,11 @@ export default function WatchItDecideVideo({ videoId, title, playLabel }: Props)
     );
   }
 
-  // Poster is built from the video title, not YouTube's auto thumbnail: those are 16:9 zoomed
-  // screen grabs, which get cropped into this 9:16 box and cut text mid-word.
+  // The cover is the video's own YouTube frame (a real still, never a stock or generated image),
+  // shown at its native 16:9 on top of the 9:16 card; the title sits below it as text. Cropping the
+  // 16:9 frame into the 9:16 box is what used to cut the on-screen text mid-word.
   const [headline, ...rest] = title.split(" — ");
   const sub = rest.join(" — ");
-
   return (
     <button
       type="button"
@@ -45,15 +45,34 @@ export default function WatchItDecideVideo({ videoId, title, playLabel }: Props)
       onClick={() => setPlaying(true)}
       aria-label={`${playLabel}: ${title}`}
     >
-      <span className="watch-facade__poster" aria-hidden="true">
-        <span className="watch-facade__eyebrow">Watch It Decide</span>
-        <span className="watch-facade__headline">{headline}</span>
-        {sub ? <span className="watch-facade__sub">{sub}</span> : null}
-      </span>
-      <span className="watch-facade__play" aria-hidden="true">
-        <svg viewBox="0 0 24 24" className="watch-facade__play-icon">
-          <path d="M8 5v14l11-7z" />
-        </svg>
+      <span
+        className="watch-facade__poster"
+        style={{ "--shot": `url(https://i.ytimg.com/vi/${videoId}/hqdefault.jpg)` } as CSSProperties}
+      >
+        <span className="watch-facade__shot">
+          {/* eslint-disable-next-line @next/next/no-img-element -- YouTube still, same as the other sites */}
+          <img
+            src={`https://i.ytimg.com/vi/${videoId}/maxresdefault.jpg`}
+            alt=""
+            width={1280}
+            height={720}
+            loading="lazy"
+            onError={(e) => {
+              const img = e.currentTarget;
+              if (!img.src.includes("/hqdefault.jpg")) img.src = `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`;
+            }}
+          />
+          <span className="watch-facade__play" aria-hidden="true">
+            <svg viewBox="0 0 24 24" className="watch-facade__play-icon">
+              <path d="M8 5v14l11-7z" />
+            </svg>
+          </span>
+        </span>
+        <span className="watch-facade__copy">
+          <span className="watch-facade__eyebrow">Watch It Decide</span>
+          <span className="watch-facade__headline">{headline}</span>
+          {sub ? <span className="watch-facade__sub">{sub}</span> : null}
+        </span>
       </span>
     </button>
   );
