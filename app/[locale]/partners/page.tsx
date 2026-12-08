@@ -46,11 +46,13 @@ export default function PartnersPage() {
                 <h3 className="panel-heading">{partner.name}</h3>
                 <p>{partner.intro[locale]}</p>
                 <p>{partner.work[locale]}</p>
-                <p>
-                  <a href={partner.url} rel="noopener noreferrer" target="_blank">
-                    {partner.url}
-                  </a>
-                </p>
+                {partner.url ? (
+                  <p>
+                    <a href={partner.url} rel="noopener noreferrer" target="_blank">
+                      {partner.url}
+                    </a>
+                  </p>
+                ) : null}
               </section>
             ))}
           </div>
