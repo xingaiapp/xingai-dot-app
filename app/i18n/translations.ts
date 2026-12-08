@@ -212,7 +212,7 @@ const translations = {
       "Found a real problem in one of our products? Want to test, review, or cover what we are building? Write to us \u2014 a few lines about what you found, or what you have in mind, is enough to start.",
     partnersDisclosureHeading: "A note on these listings",
     partnersDisclosureText:
-      "Partners named on this page provided services \u2014 testing, evaluation, or content \u2014 in exchange for this listing. A listing is a credit for work done, not a paid advertisement, and it is not an endorsement of a partner's other products or services. If the work behind a listing turns out not to hold up, we take the listing down.",
+      "Partners named on this page provided services \u2014 testing, evaluation, or content \u2014 in exchange for this listing. A listing is a credit for work done, not a paid advertisement, and it is not an endorsement of a partner's other products or services. If the work behind a listing turns out not to hold up, we take the listing down. A listing is not permanent: we review this list every three months, and if a partner and we have had no contact for three months, we write to them first and allow two weeks for a reply before removing the listing. A partner may ask to be removed at any time, and we take the listing down right away.",
 
     // Story / ecosystem
     homeLoopHeading: "How XingAI works",
@@ -699,7 +699,7 @@ const translations = {
       "在我們的產品裡找到真問題？想測試、評測或報導我們在做的東西？寫信給我們——簡單幾句說清你找到什麼、或你想做什麼，就可以開始。",
     partnersDisclosureHeading: "關於這份名單的說明",
     partnersDisclosureText:
-      "本頁列名的合作方，是以測試、評測或內容等服務交換這一筆掛名。掛名是對已完成工作的鳴謝，不是付費廣告，也不構成我們對該合作方其他產品或服務的背書。若其工作事後被發現站不住，我們會把該筆移除。",
+      "本頁列名的合作方，是以測試、評測或內容等服務交換這一筆掛名。掛名是對已完成工作的鳴謝，不是付費廣告，也不構成我們對該合作方其他產品或服務的背書。若其工作事後被發現站不住，我們會把該筆移除。掛名不是永久的：我們每 3 個月覆核一次這份名單；若與某位合作方連續 3 個月沒有任何往來，我們會先寫信通知對方、給 2 週回應期，之後才移除。合作方隨時要求下架，我們立即移除。",
 
     homeLoopHeading: "XingAI 如何運轉",
     homeLoopLead: "一條脊樑把想法變成產品。在故事頁點開產品，可看 Who / What / Where / When / Why。",
@@ -1176,7 +1176,7 @@ const translations = {
       "\uc6b0\ub9ac \uc81c\ud488\uc5d0\uc11c \uc9c4\uc9dc \ubb38\uc81c\ub97c \ucc3e\uc73c\uc168\ub098\uc694? \uc6b0\ub9ac\uac00 \ub9cc\ub4dc\ub294 \uac83\uc744 \ud14c\uc2a4\ud2b8\ud558\uac70\ub098 \ud3c9\uac00\ud558\uac70\ub098 \ub2e4\ub8e8\uace0 \uc2f6\uc73c\uc2e0\uac00\uc694? \uba54\uc77c\uc744 \ubcf4\ub0b4 \uc8fc\uc138\uc694. \ubb34\uc5c7\uc744 \ucc3e\uc558\ub294\uc9c0, \uc5b4\ub5a4 \uc0dd\uac01\uc744 \uac16\uace0 \uacc4\uc2e0\uc9c0 \uc9e7\uac8c \uc801\ub294 \uac83\ub9cc\uc73c\ub85c \uc2dc\uc791\ud560 \uc218 \uc788\uc2b5\ub2c8\ub2e4.",
     partnersDisclosureHeading: "\uc774 \uba85\ub2e8\uc5d0 \ub300\ud55c \uc548\ub0b4",
     partnersDisclosureText:
-      "\uc774 \ud398\uc774\uc9c0\uc5d0 \uc774\ub984\uc774 \uc624\ub978 \ud30c\ud2b8\ub108\ub294 \ud14c\uc2a4\ud2b8, \ud3c9\uac00, \ucf58\ud150\uce20 \ub4f1\uc758 \uc11c\ube44\uc2a4\ub97c \uc81c\uacf5\ud558\uace0 \uadf8 \ub300\uac00\ub85c \uc774 \uac8c\uc7ac\ub97c \ubc1b\uc558\uc2b5\ub2c8\ub2e4. \uac8c\uc7ac\ub294 \uc644\ub8cc\ub41c \uc791\uc5c5\uc5d0 \ub300\ud55c \uac10\uc0ac \ud45c\uc2dc\uc774\uba70 \uc720\ub8cc \uad11\uace0\uac00 \uc544\ub2c8\uace0, \ud574\ub2f9 \ud30c\ud2b8\ub108\uc758 \ub2e4\ub978 \uc81c\ud488\uc774\ub098 \uc11c\ube44\uc2a4\uc5d0 \ub300\ud55c \ubcf4\uc99d\ub3c4 \uc544\ub2d9\ub2c8\ub2e4. \ub4a4\uc5d0 \uc788\ub294 \uc791\uc5c5\uc774 \uc0ac\uc2e4\uc774 \uc544\ub2cc \uac83\uc73c\ub85c \ub4dc\ub7ec\ub098\uba74 \ud574\ub2f9 \uac8c\uc7ac\ub97c \ub0b4\ub9bd\ub2c8\ub2e4.",
+      "\uc774 \ud398\uc774\uc9c0\uc5d0 \uc774\ub984\uc774 \uc624\ub978 \ud30c\ud2b8\ub108\ub294 \ud14c\uc2a4\ud2b8, \ud3c9\uac00, \ucf58\ud150\uce20 \ub4f1\uc758 \uc11c\ube44\uc2a4\ub97c \uc81c\uacf5\ud558\uace0 \uadf8 \ub300\uac00\ub85c \uc774 \uac8c\uc7ac\ub97c \ubc1b\uc558\uc2b5\ub2c8\ub2e4. \uac8c\uc7ac\ub294 \uc644\ub8cc\ub41c \uc791\uc5c5\uc5d0 \ub300\ud55c \uac10\uc0ac \ud45c\uc2dc\uc774\uba70 \uc720\ub8cc \uad11\uace0\uac00 \uc544\ub2c8\uace0, \ud574\ub2f9 \ud30c\ud2b8\ub108\uc758 \ub2e4\ub978 \uc81c\ud488\uc774\ub098 \uc11c\ube44\uc2a4\uc5d0 \ub300\ud55c \ubcf4\uc99d\ub3c4 \uc544\ub2d9\ub2c8\ub2e4. \ub4a4\uc5d0 \uc788\ub294 \uc791\uc5c5\uc774 \uc0ac\uc2e4\uc774 \uc544\ub2cc \uac83\uc73c\ub85c \ub4dc\ub7ec\ub098\uba74 \ud574\ub2f9 \uac8c\uc7ac\ub97c \ub0b4\ub9bd\ub2c8\ub2e4. \uac8c\uc7ac\ub294 \uc601\uad6c\uc801\uc774\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. \uc800\ud76c\ub294 3\uac1c\uc6d4\ub9c8\ub2e4 \uc774 \uba85\ub2e8\uc744 \uac80\ud1a0\ud558\uba70, \ud30c\ud2b8\ub108\uc640 3\uac1c\uc6d4\uac04 \uc544\ubb34\ub7f0 \uc655\ub798\uac00 \uc5c6\uc73c\uba74 \uba3c\uc800 \uba54\uc77c\ub85c \uc54c\ub9ac\uace0 2\uc8fc\uc758 \ub2f5\ubcc0 \uae30\uac04\uc744 \ub4dc\ub9b0 \ub4a4 \uac8c\uc7ac\ub97c \ub0b4\ub9bd\ub2c8\ub2e4. \ud30c\ud2b8\ub108\uac00 \uc5b8\uc81c\ub4e0 \uc0ad\uc81c\ub97c \uc694\uccad\ud558\uba74 \uc989\uc2dc \ub0b4\ub9bd\ub2c8\ub2e4.",
 
     homeLoopHeading: "XingAI의 작동 방식",
     homeLoopLead: "하나의 척추로 아이디어가 제품이 됩니다. 스토리에서 제품을 열면 Who / What / Where / When / Why를 볼 수 있습니다.",
