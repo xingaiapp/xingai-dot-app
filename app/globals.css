@@ -7622,3 +7622,23 @@ html[data-theme="dark"] .go-logo--dark {
   margin: 0.35rem 0 0;
   line-height: 1.65;
 }
+
+/* Phones: the primary button comes before the long explanation, so it is on the first screen. */
+@media (max-width: 47.99rem) {
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-copy .hero-chain {
+    margin-bottom: 1rem;
+  }
+
+  .hero-copy .hero-goal {
+    order: 1;
+  }
+
+  .hero-copy .hero-beta-note {
+    order: 2;
+  }
+}
