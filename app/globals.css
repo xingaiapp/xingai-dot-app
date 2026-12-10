@@ -9,7 +9,7 @@
   --ink-strong: #0a0c1b;
   --muted: #4a5568;
   --line: rgba(10, 12, 27, 0.08);
-  --blue: #2675ff;
+  --blue: #1a5fd6;
   --purple: #8a2be2;
   --page-bg: #ffffff;
   --panel-bg: #fafbfd;
@@ -107,7 +107,7 @@ html[data-theme="light"] {
   --ink-strong: #0a0c1b;
   --muted: #4a5568;
   --line: rgba(10, 12, 27, 0.08);
-  --blue: #2675ff;
+  --blue: #1a5fd6;
   --purple: #8a2be2;
   --page-bg: #ffffff;
   --panel-bg: #fafbfd;
@@ -1672,7 +1672,8 @@ html[data-theme="dark"] .lang-menu {
 .product-card-visit {
   font-size: 0.8125rem;
   font-weight: 600;
-  color: var(--product-accent, var(--blue));
+  /* Brand accents are too light for small text, so mix in the text color. */
+  color: color-mix(in srgb, var(--product-accent, var(--blue)) 62%, var(--ink-strong));
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1711,19 +1712,19 @@ html[data-theme="dark"] .lang-menu {
 
 .home-path__step[data-tone="question"],
 .hero-chain__step[data-tone="question"] {
-  --path-accent: #b45309;
+  --path-accent: #984507;
 }
 .home-path__step[data-tone="research"],
 .hero-chain__step[data-tone="research"] {
-  --path-accent: #0891b2;
+  --path-accent: #0e7490;
 }
 .home-path__step[data-tone="challenge"],
 .hero-chain__step[data-tone="challenge"] {
-  --path-accent: #e11d48;
+  --path-accent: #be123c;
 }
 .home-path__step[data-tone="evidence"],
 .hero-chain__step[data-tone="evidence"] {
-  --path-accent: #059669;
+  --path-accent: #047857;
 }
 .home-path__step[data-tone="decide"],
 .hero-chain__step[data-tone="decide"] {
@@ -3521,7 +3522,7 @@ html:not([data-theme="dark"]) .home-loop__icon {
 
 html:not([data-theme="dark"]) .home-loop__stage--available,
 html:not([data-theme="dark"]) .home-loop__stage--start {
-  color: color-mix(in srgb, var(--loop-accent) 82%, #000000);
+  color: color-mix(in srgb, var(--loop-accent) 72%, #000000);
   background: color-mix(in srgb, var(--loop-accent) 18%, #ffffff);
   border: 1px solid color-mix(in srgb, var(--loop-accent) 40%, transparent);
 }
@@ -7641,4 +7642,13 @@ html[data-theme="dark"] .go-logo--dark {
   .hero-copy .hero-beta-note {
     order: 2;
   }
+}
+
+/* Dark theme: contrast for small text on the lighter blue. */
+html[data-theme="dark"] .app-card-category {
+  color: #8dbbff;
+}
+
+html[data-theme="dark"] .promo-quality-btn.is-active {
+  color: #0a0c1b;
 }
