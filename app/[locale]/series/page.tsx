@@ -2,6 +2,7 @@
 
 import { useTranslation } from "../../i18n/LanguageContext";
 import { seriesGroups, type SeriesStatus } from "../../data/series";
+import PageIcon from "../../components/PageIcon";
 
 export default function SeriesPage() {
   const { locale, t } = useTranslation();
@@ -13,6 +14,9 @@ export default function SeriesPage() {
     completed: t("seriesStatusCompleted"),
   };
 
+  const groupIcons = { travel: "plane", cook: "pot", invest: "chart" } as const;
+  const iconFor = (id: string) => groupIcons[id as keyof typeof groupIcons] ?? "play";
+
   const faqs: { q: string; a: string }[] = [
     { q: t("seriesFaqQ1"), a: t("seriesFaqA1") },
     { q: t("seriesFaqQ2"), a: t("seriesFaqA2") },
@@ -20,8 +24,9 @@ export default function SeriesPage() {
   ];
 
   return (
-    <main className="wrap">
+    <main className="wrap page-fx">
       <section className="page-header">
+        <span className="icon-badge icon-badge--hero"><PageIcon name="play" /></span>
         <h1 className="page-heading">{t("seriesHeading")}</h1>
         <p className="page-lead">{t("seriesLead")}</p>
       </section>
@@ -29,7 +34,7 @@ export default function SeriesPage() {
       <nav className="apps-jump" aria-label={t("seriesJumpLabel")}>
         {seriesGroups.map((group) => (
           <a key={group.id} href={`#series-${group.id}`} className="apps-jump__link">
-            {group.channel[locale]} <span className="apps-jump__count">{group.series.length}</span>
+            <PageIcon name={iconFor(group.id)} /> {group.channel[locale]} <span className="apps-jump__count">{group.series.length}</span>
           </a>
         ))}
       </nav>
@@ -43,7 +48,7 @@ export default function SeriesPage() {
         >
           <div className="series-group__head">
             <h2 id={`series-${group.id}-heading`} className="apps-group__heading">
-              {group.channel[locale]} <span className="series-group__handles">{group.handles}</span>
+              <span className="icon-badge"><PageIcon name={iconFor(group.id)} /></span> {group.channel[locale]} <span className="series-group__handles">{group.handles}</span>
             </h2>
             <p className="series-group__pitch">{group.pitch[locale]}</p>
             <p className="series-group__links">
@@ -77,7 +82,7 @@ export default function SeriesPage() {
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          {t("seriesPageBtn")} &rarr;
+                          <PageIcon name="list" /> {t("seriesPageBtn")} &rarr;
                         </a>
                       ) : null}
                       {s.playlistUrl ? (
@@ -87,7 +92,7 @@ export default function SeriesPage() {
                           target="_blank"
                           rel="noopener noreferrer"
                         >
-                          {t("seriesPlaylistBtn")} &rarr;
+                          <PageIcon name="play" /> {t("seriesPlaylistBtn")} &rarr;
                         </a>
                       ) : null}
                     </p>
@@ -101,7 +106,7 @@ export default function SeriesPage() {
 
       <section className="series-faq" aria-labelledby="series-faq-heading">
         <h2 id="series-faq-heading" className="apps-group__heading">
-          {t("seriesFaqHeading")}
+          <PageIcon name="info" /> {t("seriesFaqHeading")}
         </h2>
         <dl className="series-faq__list">
           {faqs.map((f) => (

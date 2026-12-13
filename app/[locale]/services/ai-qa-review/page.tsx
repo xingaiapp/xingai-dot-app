@@ -2,6 +2,7 @@
 
 import { useTranslation } from "../../../i18n/LanguageContext";
 import { trackCta } from "../../../lib/track-cta";
+import PageIcon from "../../../components/PageIcon";
 import type { Locale } from "../../../i18n/translations";
 
 const copy: Record<
@@ -107,6 +108,8 @@ const copy: Record<
   },
 };
 
+const findIcons = ["limit", "guess", "swap", "broken"] as const;
+
 export default function AiQaReviewPage() {
   const { locale } = useTranslation();
   const c = copy[locale];
@@ -114,32 +117,45 @@ export default function AiQaReviewPage() {
   const mailto = `mailto:contact@xingai.app?subject=${encodeURIComponent("[xingai.app] AI QA Review")}`;
 
   return (
-    <main className="wrap">
+    <main className="wrap page-fx">
       <section className="page-header">
+        <span className="icon-badge icon-badge--hero"><PageIcon name="shield" /></span>
         <h1 className="page-heading">{c.heading}</h1>
         <p className="page-lead">{c.lead}</p>
       </section>
 
       <div className="panel">
-        <h2 className="panel-heading">{c.findHeading}</h2>
-        <ul>
-          {c.find.map((item) => (
-            <li key={item}>{item}</li>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="search" /></span>
+          {c.findHeading}
+        </h2>
+        <ul className="icon-grid">
+          {c.find.map((item, i) => (
+            <li key={item} className="icon-card">
+              <span className="icon-badge"><PageIcon name={findIcons[i]} /></span>
+              <span>{item}</span>
+            </li>
           ))}
         </ul>
       </div>
 
       <div className="panel">
-        <h2 className="panel-heading">{c.getHeading}</h2>
-        <ul>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="box" /></span>
+          {c.getHeading}
+        </h2>
+        <ul className="icon-list">
           {c.get.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}><PageIcon name="check" /><span>{item}</span></li>
           ))}
         </ul>
       </div>
 
       <div className="panel">
-        <h2 className="panel-heading">{c.howHeading}</h2>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="steps" /></span>
+          {c.howHeading}
+        </h2>
         <ol>
           {c.how.map((item) => (
             <li key={item}>{item}</li>
@@ -148,10 +164,13 @@ export default function AiQaReviewPage() {
       </div>
 
       <div className="panel">
-        <h2 className="panel-heading">{c.notHeading}</h2>
-        <ul>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="no" /></span>
+          {c.notHeading}
+        </h2>
+        <ul className="icon-list">
           {c.not.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}><PageIcon name="no" /><span>{item}</span></li>
           ))}
         </ul>
         <p>{c.note}</p>

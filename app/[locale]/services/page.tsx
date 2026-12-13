@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useTranslation } from "../../i18n/LanguageContext";
 import { useLocalePath } from "../../lib/use-locale-path";
 import { trackCta } from "../../lib/track-cta";
+import PageIcon from "../../components/PageIcon";
 
 /**
  * Services index: the custom decision-system build (the "Build with us" nav
@@ -18,19 +19,23 @@ export default function ServicesPage() {
   const deliver = t("svcWorkshopDeliver").split("|");
 
   return (
-    <main className="wrap">
+    <main className="wrap page-fx">
       <section className="page-header">
+        <span className="icon-badge icon-badge--hero"><PageIcon name="handshake" /></span>
         <h1 className="page-heading">{t("svcHeading")}</h1>
         <p className="page-lead">{t("svcLead")}</p>
       </section>
 
       <div id="build" className="panel">
-        <h2 className="panel-heading">{t("buildHeading")}</h2>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="build" /></span>
+          {t("buildHeading")}
+        </h2>
         <p>{t("buildLead")}</p>
-        <ul>
-          <li>{t("buildPoint1")}</li>
-          <li>{t("buildPoint2")}</li>
-          <li>{t("buildPoint3")}</li>
+        <ul className="icon-list">
+          {[t("buildPoint1"), t("buildPoint2"), t("buildPoint3")].map((item) => (
+            <li key={item}><PageIcon name="check" /><span>{item}</span></li>
+          ))}
         </ul>
         <p>
           <Link
@@ -44,7 +49,10 @@ export default function ServicesPage() {
       </div>
 
       <div className="panel">
-        <h2 className="panel-heading">{t("svcAssessTitle")}</h2>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="shield" /></span>
+          {t("svcAssessTitle")}
+        </h2>
         <p>{t("svcAssessBody")}</p>
         <p>
           <Link className="cta" href={p("/services/agent-security-assessment")}>
@@ -54,7 +62,10 @@ export default function ServicesPage() {
       </div>
 
       <div className="panel">
-        <h2 className="panel-heading">{t("svcQaTitle")}</h2>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="search" /></span>
+          {t("svcQaTitle")}
+        </h2>
         <p>{t("svcQaBody")}</p>
         <p>
           <Link className="cta" href={p("/services/ai-qa-review")}>
@@ -64,18 +75,21 @@ export default function ServicesPage() {
       </div>
 
       <div className="panel">
-        <h2 className="panel-heading">{t("svcWorkshopTitle")}</h2>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="cap" /></span>
+          {t("svcWorkshopTitle")}
+        </h2>
         <p>{t("svcWorkshopBody")}</p>
         <p><strong>{t("svcWorkshopTopicsHeading")}</strong></p>
-        <ul>
+        <ul className="icon-list">
           {topics.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}><PageIcon name="check" /><span>{item}</span></li>
           ))}
         </ul>
         <p><strong>{t("svcWorkshopDeliverHeading")}</strong></p>
-        <ul>
+        <ul className="icon-list">
           {deliver.map((item) => (
-            <li key={item}>{item}</li>
+            <li key={item}><PageIcon name="check" /><span>{item}</span></li>
           ))}
         </ul>
         <p>
@@ -92,7 +106,10 @@ export default function ServicesPage() {
       <p className="page-lead">{t("svcFeeNote")}</p>
 
       <div className="panel">
-        <h2 className="panel-heading">{t("svcOtherHeading")}</h2>
+        <h2 className="panel-heading icon-heading">
+          <span className="icon-badge"><PageIcon name="chat" /></span>
+          {t("svcOtherHeading")}
+        </h2>
         <p>{t("svcOtherBody")}</p>
         <p>
           <Link className="cta" href={p("/contact")}>

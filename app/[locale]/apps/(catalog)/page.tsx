@@ -15,6 +15,7 @@ import AppIcon from "../../../components/AppIcon";
 import WatchItDecideVideo from "../../../components/WatchItDecideVideo";
 import WatchGallery from "../../../components/WatchGallery";
 import AppDemoScreenshot from "../../../components/AppDemoScreenshot";
+import PageIcon from "../../../components/PageIcon";
 import { appsCatalogFaqHeading, appsCatalogFaqItems } from "../../../lib/static-faq-schema";
 
 /**
@@ -46,6 +47,8 @@ export default function AppsPage() {
     daily: t("appsLiveDaily"),
     research: t("appsLiveResearch"),
   };
+
+  const groupIcons = { live: "live", demo: "flask", "coming-soon": "clock", internal: "tool" } as const;
 
   const renderCards = (apps: AppData[]) => (
     <ul className="app-cards app-cards--full">
@@ -85,15 +88,15 @@ export default function AppsPage() {
               <p className="app-card-tagline">{app.tagline}</p>
               <dl className="app-card-fit">
                 <div>
-                  <dt>{t("appCardCanDo")}</dt>
+                  <dt><PageIcon name="check" /> {t("appCardCanDo")}</dt>
                   <dd>{app.canDo}</dd>
                 </div>
                 <div>
-                  <dt>{t("appCardBestFor")}</dt>
+                  <dt><PageIcon name="user" /> {t("appCardBestFor")}</dt>
                   <dd>{app.bestFor}</dd>
                 </div>
                 <div>
-                  <dt>{t("appCardClickTarget")}</dt>
+                  <dt><PageIcon name="play" /> {t("appCardClickTarget")}</dt>
                   <dd>{app.clickTarget}</dd>
                 </div>
               </dl>
@@ -118,8 +121,9 @@ export default function AppsPage() {
   );
 
   return (
-    <main className="wrap">
+    <main className="wrap page-fx">
       <section className="page-header">
+        <span className="icon-badge icon-badge--hero"><PageIcon name="grid" /></span>
         <h1 className="page-heading">{t("appsHeading")}</h1>
         <p className="page-lead">{t("appsLead")}</p>
       </section>
@@ -144,7 +148,7 @@ export default function AppsPage() {
       <nav className="apps-jump" aria-label={t("appsJumpLabel")}>
         {groups.map(({ key, apps }) => (
           <a key={key} href={`#apps-${key}`} className="apps-jump__link">
-            {groupLabels[key]} <span className="apps-jump__count">{apps.length}</span>
+            <PageIcon name={groupIcons[key]} /> {groupLabels[key]} <span className="apps-jump__count">{apps.length}</span>
           </a>
         ))}
       </nav>
@@ -153,7 +157,7 @@ export default function AppsPage() {
         key === "internal" ? (
           <details key={key} id={`apps-${key}`} className="apps-group apps-group--internal">
             <summary className="apps-group__heading">
-              {groupLabels[key]} <span className="apps-jump__count">{apps.length}</span>
+              <PageIcon name={groupIcons[key]} /> {groupLabels[key]} <span className="apps-jump__count">{apps.length}</span>
             </summary>
             <p className="apps-group__note">{t("appsGroupInternalNote")}</p>
             {renderCards(apps)}
@@ -166,7 +170,7 @@ export default function AppsPage() {
             aria-labelledby={`apps-${key}-heading`}
           >
             <h2 id={`apps-${key}-heading`} className="apps-group__heading">
-              {groupLabels[key]} <span className="apps-jump__count">{apps.length}</span>
+              <PageIcon name={groupIcons[key]} /> {groupLabels[key]} <span className="apps-jump__count">{apps.length}</span>
             </h2>
             {key === "live" ? renderLiveWeighted(apps) : renderCards(apps)}
           </section>
