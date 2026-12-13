@@ -7871,3 +7871,17 @@ html[data-theme="dark"] .promo-quality-btn.is-active {
     margin-bottom: 0.6rem;
   }
 }
+
+/* Scrollable cast row: plain `center` pushed the first avatars out of reach on phones. */
+.team-cast__leaders {
+  justify-content: safe center;
+}
+
+/* Legal pages: touch targets. */
+.legal-related a,
+.legal-wrap .breadcrumb,
+main .pricing-feature > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
