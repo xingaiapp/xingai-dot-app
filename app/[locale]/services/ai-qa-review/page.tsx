@@ -1,0 +1,166 @@
+"use client";
+
+import { useTranslation } from "../../../i18n/LanguageContext";
+import { trackCta } from "../../../lib/track-cta";
+import type { Locale } from "../../../i18n/translations";
+
+const copy: Record<
+  Locale,
+  {
+    heading: string;
+    lead: string;
+    findHeading: string;
+    find: string[];
+    getHeading: string;
+    get: string[];
+    howHeading: string;
+    how: string[];
+    notHeading: string;
+    not: string[];
+    note: string;
+    cta: string;
+  }
+> = {
+  en: {
+    heading: "AI QA Review",
+    lead: "Your AI works. Can people rely on it? We look for problems that ordinary feature testing often misses in AI products.",
+    findHeading: "What we look for",
+    find: [
+      "Ignored limits: a user states a budget or an exclusion and the result breaks it",
+      "Confident guesses: the answer sounds sure about something it cannot know",
+      "Contradictions: a later answer disagrees with an earlier one",
+      "Broken key paths: phones, timeouts and double submits break the main flow",
+    ],
+    getHeading: "What you get",
+    get: [
+      "One AI feature and 25 test cases",
+      "A report with reproduction steps and severity",
+      "A 30-minute walkthrough",
+      "One retest within 14 days",
+    ],
+    howHeading: "How it works",
+    how: [
+      "Tell us about the feature",
+      "We agree the scope and you sign a written authorization",
+      "We test with test accounts and made-up data",
+      "You receive the report privately",
+    ],
+    notHeading: "What this is not",
+    not: [
+      "Not a penetration test, a security audit or a certification",
+      "No promise that every problem will be found",
+      "We do not currently take medical, financial advice, legal, children's, gambling or adult products",
+    ],
+    note: "We test nothing without written authorization. Reports go only to the contact you name. Each engagement is governed by its own written agreement.",
+    cta: "Ask about your AI feature",
+  },
+  zh: {
+    heading: "AI QA 檢查",
+    lead: "你的 AI 能跑。它靠得住嗎？我們專查 AI 產品裡一般功能測試容易漏掉的問題。",
+    findHeading: "我們查什麼",
+    find: [
+      "限制被忽略：使用者給了預算或排除項，結果卻不遵守",
+      "自信地猜：對不可能知道的事，回答得很肯定",
+      "前後矛盾：後面的回答和前面說法不一",
+      "關鍵流程出錯：手機、逾時、重複送出讓主流程走不通",
+    ],
+    getHeading: "你會拿到",
+    get: ["1 個 AI 功能、25 條測試案例", "附重現步驟和嚴重級別的報告", "30 分鐘講解", "14 天內複測一次"],
+    howHeading: "怎麼進行",
+    how: ["告訴我們要測的功能", "確認範圍，簽署書面授權", "用測試帳號和虛構資料測試", "報告私下交給你"],
+    notHeading: "這項服務不是什麼",
+    not: [
+      "不是滲透測試、安全審計或認證",
+      "不保證找出全部問題",
+      "目前不接醫療、金融建議、法律、兒童、博弈、成人類產品",
+    ],
+    note: "沒有書面授權，我們不測任何系統。報告只交給你指定的聯絡人。每個案子另以書面協議為準。",
+    cta: "聊聊你的 AI 功能",
+  },
+  ko: {
+    heading: "AI QA 리뷰",
+    lead: "AI는 작동합니다. 믿고 쓸 수 있을까요? 일반 기능 테스트가 놓치기 쉬운 AI 제품의 문제를 찾습니다.",
+    findHeading: "무엇을 확인하나요",
+    find: [
+      "무시되는 조건: 예산이나 제외 항목을 말해도 결과가 지키지 않습니다",
+      "확신에 찬 추측: 알 수 없는 일을 확신하듯 답합니다",
+      "앞뒤 모순: 나중 답변이 앞선 답변과 다릅니다",
+      "핵심 흐름 오류: 모바일, 시간 초과, 중복 제출에서 흐름이 끊깁니다",
+    ],
+    getHeading: "받으시는 것",
+    get: ["AI 기능 1개, 테스트 케이스 25개", "재현 단계와 심각도가 담긴 보고서", "30분 설명", "14일 이내 재테스트 1회"],
+    howHeading: "진행 방식",
+    how: [
+      "테스트할 기능을 알려 주세요",
+      "범위를 합의하고 서면 승인서에 서명합니다",
+      "테스트 계정과 가상 데이터로 테스트합니다",
+      "보고서는 비공개로 전달합니다",
+    ],
+    notHeading: "제공하지 않는 것",
+    not: [
+      "모의 해킹, 보안 감사, 인증이 아닙니다",
+      "모든 문제를 찾는다고 보장하지 않습니다",
+      "의료, 투자 자문, 법률, 아동, 도박, 성인 제품은 현재 받지 않습니다",
+    ],
+    note: "서면 승인 없이는 어떤 시스템도 테스트하지 않습니다. 보고서는 지정하신 담당자에게만 전달합니다. 각 건은 별도의 서면 계약을 따릅니다.",
+    cta: "AI 기능 문의하기",
+  },
+};
+
+export default function AiQaReviewPage() {
+  const { locale } = useTranslation();
+  const c = copy[locale];
+
+  const mailto = `mailto:contact@xingai.app?subject=${encodeURIComponent("[xingai.app] AI QA Review")}`;
+
+  return (
+    <main className="wrap">
+      <section className="page-header">
+        <h1 className="page-heading">{c.heading}</h1>
+        <p className="page-lead">{c.lead}</p>
+      </section>
+
+      <div className="panel">
+        <h2 className="panel-heading">{c.findHeading}</h2>
+        <ul>
+          {c.find.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="panel">
+        <h2 className="panel-heading">{c.getHeading}</h2>
+        <ul>
+          {c.get.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      </div>
+
+      <div className="panel">
+        <h2 className="panel-heading">{c.howHeading}</h2>
+        <ol>
+          {c.how.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ol>
+      </div>
+
+      <div className="panel">
+        <h2 className="panel-heading">{c.notHeading}</h2>
+        <ul>
+          {c.not.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+        <p>{c.note}</p>
+        <p>
+          <a className="cta" href={mailto} onClick={() => trackCta("contact", "services")}>
+            {c.cta}
+          </a>
+        </p>
+      </div>
+    </main>
+  );
+}

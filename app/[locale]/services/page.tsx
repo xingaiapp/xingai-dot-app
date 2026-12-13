@@ -7,7 +7,7 @@ import { trackCta } from "../../lib/track-cta";
 
 /**
  * Services index: the custom decision-system build (the "Build with us" nav
- * target, so it comes first) plus two fixed-scope offers. No prices on the
+ * target, so it comes first) plus three fixed-scope offers. No prices on the
  * page by design — fees are quoted after a scoping call.
  */
 export default function ServicesPage() {
@@ -49,6 +49,16 @@ export default function ServicesPage() {
         <p>
           <Link className="cta" href={p("/services/agent-security-assessment")}>
             {t("svcAssessLink")}
+          </Link>
+        </p>
+      </div>
+
+      <div className="panel">
+        <h2 className="panel-heading">{t("svcQaTitle")}</h2>
+        <p>{t("svcQaBody")}</p>
+        <p>
+          <Link className="cta" href={p("/services/ai-qa-review")}>
+            {t("svcQaLink")}
           </Link>
         </p>
       </div>
