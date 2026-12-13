@@ -19,6 +19,7 @@ const staticPaths = [
   "/engineering",
   "/services",
   "/services/agent-security-assessment",
+  "/services/ai-qa-review",
   "/pricing",
   "/legal",
   "/legal/privacy",
