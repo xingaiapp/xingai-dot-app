@@ -7817,3 +7817,57 @@ html[data-theme="dark"] .promo-quality-btn.is-active {
     rotate: none;
   }
 }
+
+/* ── Phone and desktop layout fixes ── */
+/* A long unbroken child must not widen the story grid past the phone screen. */
+.story-cluster-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.story-cluster-card {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 48rem) {
+  .story-cluster-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* A shelf with a single app uses the full row, image beside the text. */
+  .app-cards--full > .app-card:only-child {
+    grid-column: 1 / -1;
+  }
+
+  .app-cards--full > .app-card:only-child .app-card-link {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: center;
+  }
+}
+
+/* Touch targets. */
+.series-card__btn {
+  min-height: 2.75rem;
+  gap: 0.35rem;
+}
+
+.hero-slide-dot::after {
+  content: "";
+  position: absolute;
+  inset: -18px -4px;
+}
+
+.hero-slide-dot {
+  position: relative;
+}
+
+@media (max-width: 35.99rem) {
+  .icon-badge--hero {
+    width: 2.75rem;
+    height: 2.75rem;
+    border-radius: 12px;
+    font-size: 1.3rem;
+    margin-bottom: 0.6rem;
+  }
+}
