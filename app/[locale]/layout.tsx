@@ -20,6 +20,9 @@ import MobileBottomNav from "../components/MobileBottomNav";
 import { MobileNavDrawerProvider } from "../components/MobileNavDrawer";
 import LocaleProviders from "../components/LocaleProviders";
 
+/** Google Analytics 4 measurement ID for xingai.app (ADR-0466). */
+const GA_MEASUREMENT_ID = "G-N1NCZNDN83";
+
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -103,6 +106,13 @@ export default async function LocaleLayout({ children, params }: Props) {
         <script dangerouslySetInnerHTML={{ __html: initScript }} />
         {/* Ahrefs Web Analytics (ADR-0049) */}
         <script src="https://analytics.ahrefs.com/analytics.js" data-key="gSgBozfCvRGLgSRaEMTZWg" async />
+        {/* Google Analytics 4 (ADR-0466) */}
+        <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', '${GA_MEASUREMENT_ID}');`,
+          }}
+        />
       </head>
       <body className="site-body">
         <script
