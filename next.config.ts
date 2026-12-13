@@ -53,8 +53,8 @@ const nextConfig: NextConfig = {
     );
     return [
       ...legal,
-      // /card and /adr have one language only; the header language switch adds a prefix.
-      { source: "/:locale(zh|ko)/:page(card|adr)/:path*", destination: "/:page/:path*", permanent: false },
+      // /card has one language only; the header language switch adds a prefix.
+      { source: "/:locale(zh|ko)/card", destination: "/card", permanent: false },
       { source: "/apps/shopradar", destination: "/apps/shop-radar", permanent: true },
       { source: "/zh/apps/shopradar", destination: "/zh/apps/shop-radar", permanent: true },
       { source: "/ko/apps/shopradar", destination: "/ko/apps/shop-radar", permanent: true },
