@@ -16,13 +16,14 @@ export type LegalDoc = {
 };
 
 const updated = "October 7, 2026";
+const privacyUpdated = "December 13, 2026";
 
 const en: Record<LegalDocId, LegalDoc> = {
   privacy: {
     title: "Privacy Policy",
     metaDescription:
       "How XingAI (xingai.app) collects, uses, and protects information when you browse the platform or use linked demos.",
-    updated,
+    updated: privacyUpdated,
     intro:
       "This policy describes how XingAI (“we”, “us”) handles information on xingai.app and related marketing pages. Individual AI products may publish their own policies when you use a live demo on a separate domain.",
     sections: [
@@ -31,6 +32,7 @@ const en: Record<LegalDocId, LegalDoc> = {
         paragraphs: [
           "On this site we may collect information you send us directly, such as your email address and message contents when you contact us through the contact form or email.",
           "We automatically receive basic technical data from your browser and device, including IP address, browser type, pages visited, and approximate region. This comes from standard hosting logs and cookieless Vercel Web Analytics (page views and optional CTA events we attach in the product UI). The site also loads Ahrefs Web Analytics, which counts visits.",
+          "We also use Google Analytics 4, provided by Google, to measure traffic. Its script sets cookies (_ga and _ga_*) in your browser, which by default can last up to two years, and sends Google information such as the page address you view, the referring page, interactions such as scrolling and outbound link clicks, your device and browser, and your approximate location. Google processes this data under its own privacy policy (https://policies.google.com/privacy). To opt out, block these cookies in your browser or install Google's opt-out add-on (https://tools.google.com/dlpage/gaoptout).",
           "When you open a linked demo (for example cook.xingai.app or invest.xingai.app), that product’s site may collect additional data under its own policy.",
         ],
       },
@@ -52,7 +54,7 @@ const en: Record<LegalDocId, LegalDoc> = {
       {
         heading: "Sharing with service providers",
         paragraphs: [
-          "We use infrastructure providers that process data on our behalf to deliver the site — including Vercel for hosting and analytics, Ahrefs for visit analytics, and Resend to deliver messages submitted through the contact form.",
+          "We use infrastructure providers that process data on our behalf to deliver the site — including Vercel for hosting and analytics, Ahrefs and Google Analytics for visit analytics, and Resend to deliver messages submitted through the contact form.",
           "We may disclose information if required by law or to protect the rights, safety, and security of users and the public.",
         ],
       },
@@ -214,7 +216,7 @@ const zh: Record<LegalDocId, LegalDoc> = {
   privacy: {
     title: "隱私政策",
     metaDescription: "XingAI（xingai.app）如何收集、使用和保護您的資訊。",
-    updated,
+    updated: privacyUpdated,
     intro:
       "本政策說明 XingAI（“我們”）如何在 xingai.app 及相關營銷頁面處理資訊。當您使用獨立域名上的 Demo 時，該產品可能適用其自有政策。",
     sections: [
@@ -223,6 +225,7 @@ const zh: Record<LegalDocId, LegalDoc> = {
         paragraphs: [
           "您透過聯絡表單或郵件主動提供的資訊（例如郵箱地址、訊息內容）。",
           "瀏覽器與裝置的基礎技術資料（如 IP、瀏覽器型別、訪問頁面、大致地區），來自常規託管日誌，以及無 Cookie 的 Vercel Web Analytics（頁面瀏覽與我們在產品介面附加的 CTA 事件）。本站還載入 Ahrefs Web Analytics，用於統計訪問量。",
+          "我們也使用 Google 提供的 Google Analytics 4 統計流量。它的腳本會在你的瀏覽器中設置 cookie（_ga 和 _ga_*），預設最長可保留兩年，並向 Google 發送你瀏覽的頁面網址、來源頁面、捲動和點擊站外連結等互動、裝置與瀏覽器資訊，以及大致地區。Google 依其隱私政策處理這些資料（https://policies.google.com/privacy）。如不想被統計，可在瀏覽器中封鎖這些 cookie，或安裝 Google 的停用外掛（https://tools.google.com/dlpage/gaoptout）。",
           "當您開啟關聯 Demo（如 cook.xingai.app）時，該產品站點可能按其政策收集額外資料。",
         ],
       },
@@ -244,7 +247,7 @@ const zh: Record<LegalDocId, LegalDoc> = {
       {
         heading: "與服務提供商共享",
         paragraphs: [
-          "我們使用基礎設施服務商代表我們處理資料以提供網站——包括 Vercel（託管與分析）、Ahrefs（訪問統計）以及 Resend（投遞聯絡表單訊息）。",
+          "我們使用基礎設施服務商代表我們處理資料以提供網站——包括 Vercel（託管與分析）、Ahrefs 和 Google Analytics（訪問統計）以及 Resend（投遞聯絡表單訊息）。",
           "在法律要求或為保護使用者與公眾安全所必需時，我們可能披露資訊。",
         ],
       },
@@ -398,7 +401,7 @@ const ko: Record<LegalDocId, LegalDoc> = {
   privacy: {
     title: "개인정보 처리방침",
     metaDescription: "XingAI(xingai.app)의 정보 수집·이용·보호 방식.",
-    updated,
+    updated: privacyUpdated,
     intro:
       "본 방침은 xingai.app 및 관련 마케팅 페이지에서 XingAI(“당사”)가 정보를 처리하는 방법을 설명합니다. 별도 도메인의 라이브 데모는 해당 제품 정책이 적용될 수 있습니다.",
     sections: [
@@ -407,6 +410,7 @@ const ko: Record<LegalDocId, LegalDoc> = {
         paragraphs: [
           "문의 양식이나 이메일로 직접 제공하신 정보(이메일, 메시지 내용 등).",
           "브라우저·기기의 기본 기술 데이터(IP, 브라우저 유형, 방문 페이지, 대략적 지역) — 호스팅 로그와 쿠키 없는 Vercel Web Analytics(페이지뷰 및 UI에 붙인 CTA 이벤트)를 통해 수집됩니다. 또한 방문 수를 세는 Ahrefs Web Analytics가 로드됩니다.",
+          "트래픽 측정을 위해 Google이 제공하는 Google Analytics 4도 사용합니다. 이 스크립트는 브라우저에 쿠키(_ga, _ga_*)를 설정하며(기본 최대 2년 보관), 보고 있는 페이지 주소, 이전 페이지, 스크롤·외부 링크 클릭 같은 상호작용, 기기와 브라우저 정보, 대략적인 지역을 Google로 보냅니다. Google은 자체 개인정보 처리방침(https://policies.google.com/privacy)에 따라 이 데이터를 처리합니다. 원치 않으면 브라우저에서 해당 쿠키를 차단하거나 Google의 차단 부가 기능(https://tools.google.com/dlpage/gaoptout)을 설치하세요.",
           "연결된 데모(예: cook.xingai.app) 이용 시 해당 사이트가 자체 정책에 따라 추가 정보를 수집할 수 있습니다.",
         ],
       },
@@ -428,7 +432,7 @@ const ko: Record<LegalDocId, LegalDoc> = {
       {
         heading: "서비스 제공업체와 공유",
         paragraphs: [
-          "사이트 제공을 위해 인프라 업체가 당사를 대신해 데이터를 처리합니다 — Vercel(호스팅·분석), Ahrefs(방문 분석), Resend(문의 양식 메일 전달)를 포함합니다.",
+          "사이트 제공을 위해 인프라 업체가 당사를 대신해 데이터를 처리합니다 — Vercel(호스팅·분석), Ahrefs와 Google Analytics(방문 분석), Resend(문의 양식 메일 전달)를 포함합니다.",
           "법률에 따르거나 이용자·공공의 안전을 보호하기 위해 필요한 경우 정보를 공개할 수 있습니다.",
         ],
       },
