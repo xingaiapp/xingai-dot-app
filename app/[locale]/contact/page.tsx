@@ -153,6 +153,14 @@ export default function ContactPage() {
         </div>
 
         <div className="panel contact-card">
+          <h2 className="panel-heading">{t("contactPhoneLabel")}</h2>
+          <p>{t("contactPhoneDesc")}</p>
+          <a className="cta cta--outline" href="tel:+15127903603">
+            +1 (512) 790-3603
+          </a>
+        </div>
+
+        <div className="panel contact-card">
           <h2 className="panel-heading">{t("contactCustomLabel")}</h2>
           <p>{t("contactCustomDesc")}</p>
           <a className="cta cta--outline" href="mailto:contact@xingai.app">

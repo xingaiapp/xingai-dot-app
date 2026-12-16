@@ -20,6 +20,7 @@ const copy: Record<
     not: string[];
     note: string;
     cta: string;
+    phoneNote: string;
   }
 > = {
   en: {
@@ -54,6 +55,7 @@ const copy: Record<
     ],
     note: "We test nothing without written authorization. Reports go only to the contact you name. Each engagement is governed by its own written agreement.",
     cta: "Ask about your AI feature",
+    phoneNote: "Prefer to talk? Call or leave us a voicemail:",
   },
   zh: {
     heading: "AI QA 檢查",
@@ -77,6 +79,7 @@ const copy: Record<
     ],
     note: "沒有書面授權，我們不測任何系統。報告只交給你指定的聯絡人。每個案子另以書面協議為準。",
     cta: "聊聊你的 AI 功能",
+    phoneNote: "想直接聊聊？打電話或給我們留語音訊息：",
   },
   ko: {
     heading: "AI QA 리뷰",
@@ -105,6 +108,7 @@ const copy: Record<
     ],
     note: "서면 승인 없이는 어떤 시스템도 테스트하지 않습니다. 보고서는 지정하신 담당자에게만 전달합니다. 각 건은 별도의 서면 계약을 따릅니다.",
     cta: "AI 기능 문의하기",
+    phoneNote: "직접 통화하고 싶으신가요? 전화 또는 음성 메시지를 남겨 주세요:",
   },
 };
 
@@ -177,6 +181,12 @@ export default function AiQaReviewPage() {
         <p>
           <a className="cta" href={mailto} onClick={() => trackCta("contact", "services")}>
             {c.cta}
+          </a>
+        </p>
+        <p>
+          {c.phoneNote}{" "}
+          <a href="tel:+15127903603" onClick={() => trackCta("contact", "services")}>
+            +1 (512) 790-3603
           </a>
         </p>
       </div>
