@@ -14,6 +14,11 @@ const copy: Record<
     find: string[];
     getHeading: string;
     get: string[];
+    funnelHeading: string;
+    funnelBody: string;
+    funnelBtn1: string;
+    funnelBody2: string;
+    funnelBtn2: string;
     howHeading: string;
     how: string[];
     notHeading: string;
@@ -40,6 +45,12 @@ const copy: Record<
       "A 30-minute walkthrough",
       "One retest within 14 days",
     ],
+    funnelHeading: "Start with a fixed-scope review",
+    funnelBody:
+      "QA Review Sprint — $199. One site or one key flow, a written report with reproduction steps and a prioritized fix list, delivered in 5 business days.",
+    funnelBtn1: "Book the $199 QA Review Sprint",
+    funnelBody2: "Need the fix built too? Decision Page Sprint — $499 / $999.",
+    funnelBtn2: "See the Decision Page Sprint",
     howHeading: "How it works",
     how: [
       "Tell us about the feature",
@@ -69,6 +80,11 @@ const copy: Record<
     ],
     getHeading: "你會拿到",
     get: ["1 個 AI 功能、25 條測試案例", "附重現步驟和嚴重級別的報告", "30 分鐘講解", "14 天內複測一次"],
+    funnelHeading: "先從固定範圍審查開始",
+    funnelBody: "QA Review Sprint — $199。一個站或一個關鍵流程，交付帶重現步驟的書面報告＋優先級修復清單，5 個工作天交件。",
+    funnelBtn1: "預約 $199 QA Review Sprint",
+    funnelBody2: "連修復一起做？Decision Page Sprint — $499／$999。",
+    funnelBtn2: "看 Decision Page Sprint",
     howHeading: "怎麼進行",
     how: ["告訴我們要測的功能", "確認範圍，簽署書面授權", "用測試帳號和虛構資料測試", "報告私下交給你"],
     notHeading: "這項服務不是什麼",
@@ -93,6 +109,11 @@ const copy: Record<
     ],
     getHeading: "받으시는 것",
     get: ["AI 기능 1개, 테스트 케이스 25개", "재현 단계와 심각도가 담긴 보고서", "30분 설명", "14일 이내 재테스트 1회"],
+    funnelHeading: "고정 범위 리뷰부터 시작하세요",
+    funnelBody: "QA Review Sprint — $199. 사이트 하나 또는 핵심 흐름 하나, 재현 단계가 담긴 보고서와 우선순위 수정 목록을 영업일 5일 안에 전달합니다.",
+    funnelBtn1: "$199 QA Review Sprint 예약하기",
+    funnelBody2: "수정까지 맡기시겠어요? Decision Page Sprint — $499 / $999.",
+    funnelBtn2: "Decision Page Sprint 보기",
     howHeading: "진행 방식",
     how: [
       "테스트할 기능을 알려 주세요",
@@ -153,6 +174,32 @@ export default function AiQaReviewPage() {
             <li key={item}><PageIcon name="check" /><span>{item}</span></li>
           ))}
         </ul>
+      </div>
+
+      <div className="panel">
+        <h2 className="panel-heading">{c.funnelHeading}</h2>
+        <p>{c.funnelBody}</p>
+        <p>
+          <a
+            className="cta"
+            href="https://fiveloavesmedia.gumroad.com/l/ssahm"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {c.funnelBtn1}
+          </a>
+        </p>
+        <p>{c.funnelBody2}</p>
+        <p>
+          <a
+            className="cta"
+            href="https://fiveloavesmedia.gumroad.com/l/decision-page-sprint"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {c.funnelBtn2}
+          </a>
+        </p>
       </div>
 
       <div className="panel">
