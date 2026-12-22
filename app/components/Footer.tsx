@@ -382,6 +382,28 @@ export default function Footer() {
         </nav>
       </div>
 
+      <section className="footer-card" aria-labelledby="footer-card-heading">
+        <div className="footer-card__text">
+          <h2 id="footer-card-heading">{t("footerCardHeading")}</h2>
+          <p>{t("footerCardLead")}</p>
+          <p className="footer-card__apps">{t("footerCardApps")}</p>
+          <p className="footer-card__link">
+            <Link href={p("/card")} className="footer-card__open">
+              {t("footerCardOpen")} <span aria-hidden="true">→</span>
+            </Link>{" "}
+            <a href="https://xingai.app/card">xingai.app/card</a>
+          </p>
+        </div>
+        <Image
+          className="footer-card__image"
+          src="/business-card-back.png"
+          alt="XingAI business card with QR code linking to xingai.app/card"
+          width={1050}
+          height={600}
+          sizes="(max-width: 48rem) 100vw, 22rem"
+        />
+      </section>
+
       <div className="footer-bottom">
         <div className="footer-bottom__meta">
           <span>&copy; {new Date().getFullYear()} xingai.app</span>

@@ -4532,6 +4532,63 @@ html[data-theme="dark"] .contact-form__input:focus {
   fill: currentColor;
 }
 
+.footer-card {
+  display: grid;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.footer-card h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.25;
+  color: var(--ink-strong);
+}
+
+.footer-card p {
+  margin: 0.55rem 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.footer-card__apps {
+  font-weight: 600;
+  color: var(--ink-strong);
+}
+
+.footer-card__link a {
+  color: var(--blue);
+  text-decoration: none;
+}
+
+.footer-card__link a:hover {
+  text-decoration: underline;
+}
+
+/* The QR image is desktop-only: on a phone the visitor is already on
+   the device that would scan it, so the tappable /card link above
+   replaces it (ADR-0487). */
+.footer-card__image {
+  display: none;
+}
+
+@media (min-width: 48rem) {
+  .footer-card {
+    grid-template-columns: 1fr auto;
+  }
+
+  .footer-card__image {
+    display: block;
+    width: 22rem;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 8px 28px var(--photo-shadow);
+  }
+}
+
 .footer-bottom {
   display: grid;
   gap: 0.9rem;
