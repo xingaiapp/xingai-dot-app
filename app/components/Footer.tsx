@@ -271,6 +271,15 @@ export default function Footer() {
               <FooterLinkIcon name="systems" />
               <span>XingAI Home</span>
             </a>
+            <a
+              href="https://fiveloavesmedia.gumroad.com"
+              className="footer-resource-link"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <FooterLinkIcon name="systems" />
+              <span>Five Loaves Media</span>
+            </a>
           </div>
         </nav>
 
