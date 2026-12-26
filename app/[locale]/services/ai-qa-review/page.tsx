@@ -10,6 +10,7 @@ const copy: Record<
   {
     heading: string;
     lead: string;
+    focus: string;
     findHeading: string;
     find: string[];
     getHeading: string;
@@ -31,6 +32,7 @@ const copy: Record<
   en: {
     heading: "AI QA Review",
     lead: "Your AI works. Can people rely on it? We look for problems that ordinary feature testing often misses in AI products.",
+    focus: "Our focus: Customer Support · Sales · Business Automation · Scheduling · Productivity",
     findHeading: "What we look for",
     find: [
       "Ignored limits: a user states a budget or an exclusion and the result breaks it",
@@ -62,7 +64,7 @@ const copy: Record<
     not: [
       "Not a penetration test, a security audit or a certification",
       "No promise that every problem will be found",
-      "We do not currently take medical, financial advice, legal, children's, gambling or adult products",
+      "We do not currently take products involving medical or healthcare decisions, financial advice, legal matters, insurance decisions, credit or lending decisions, employment decisions, or children's, gambling or adult products",
     ],
     note: "We test nothing without written authorization. Reports go only to the contact you name. Each engagement is governed by its own written agreement.",
     cta: "Ask about your AI feature",
@@ -71,6 +73,7 @@ const copy: Record<
   zh: {
     heading: "AI QA 檢查",
     lead: "你的 AI 能跑。它靠得住嗎？我們專查 AI 產品裡一般功能測試容易漏掉的問題。",
+    focus: "我們的專注領域：客戶支援 · 銷售 · 業務自動化 · 排程預約 · 生產力",
     findHeading: "我們查什麼",
     find: [
       "限制被忽略：使用者給了預算或排除項，結果卻不遵守",
@@ -91,7 +94,7 @@ const copy: Record<
     not: [
       "不是滲透測試、安全審計或認證",
       "不保證找出全部問題",
-      "目前不接醫療、金融建議、法律、兒童、博弈、成人類產品",
+      "目前不接醫療與健康照護、金融建議、法律、保險決策、信貸與借貸決策、僱傭決策、兒童、博弈、成人類產品",
     ],
     note: "沒有書面授權，我們不測任何系統。報告只交給你指定的聯絡人。每個案子另以書面協議為準。",
     cta: "聊聊你的 AI 功能",
@@ -100,6 +103,7 @@ const copy: Record<
   ko: {
     heading: "AI QA 리뷰",
     lead: "AI는 작동합니다. 믿고 쓸 수 있을까요? 일반 기능 테스트가 놓치기 쉬운 AI 제품의 문제를 찾습니다.",
+    focus: "집중 분야: 고객 지원 · 영업 · 비즈니스 자동화 · 일정 및 예약 · 생산성",
     findHeading: "무엇을 확인하나요",
     find: [
       "무시되는 조건: 예산이나 제외 항목을 말해도 결과가 지키지 않습니다",
@@ -125,7 +129,7 @@ const copy: Record<
     not: [
       "모의 해킹, 보안 감사, 인증이 아닙니다",
       "모든 문제를 찾는다고 보장하지 않습니다",
-      "의료, 투자 자문, 법률, 아동, 도박, 성인 제품은 현재 받지 않습니다",
+      "의료·헬스케어, 금융 자문, 법률, 보험 결정, 신용·대출 결정, 고용 결정 관련 제품과 아동, 도박, 성인 제품은 현재 받지 않습니다",
     ],
     note: "서면 승인 없이는 어떤 시스템도 테스트하지 않습니다. 보고서는 지정하신 담당자에게만 전달합니다. 각 건은 별도의 서면 계약을 따릅니다.",
     cta: "AI 기능 문의하기",
@@ -147,6 +151,7 @@ export default function AiQaReviewPage() {
         <span className="icon-badge icon-badge--hero"><PageIcon name="shield" /></span>
         <h1 className="page-heading">{c.heading}</h1>
         <p className="page-lead">{c.lead}</p>
+        <p className="page-lead">{c.focus}</p>
       </section>
 
       <div className="panel">
