@@ -31,7 +31,7 @@ const copy: Record<
 > = {
   en: {
     heading: "AI QA Review",
-    lead: "Your AI works. Can people rely on it? We look for problems that ordinary feature testing often misses in AI products.",
+    lead: "Independent QA sign-off for AI products — we check, verify, and sign off before you ship. We look for the problems ordinary feature testing often misses, before your customers find them.",
     focus: "Our focus: Customer Support · Sales · Business Automation · Scheduling · Productivity",
     findHeading: "What we look for",
     find: [
@@ -72,7 +72,7 @@ const copy: Record<
   },
   zh: {
     heading: "AI QA 檢查",
-    lead: "你的 AI 能跑。它靠得住嗎？我們專查 AI 產品裡一般功能測試容易漏掉的問題。",
+    lead: "AI 產品交付前的獨立驗收——在你上線之前，我們逐項檢查、核實、簽字把關，專查一般功能測試容易漏掉的問題，讓問題在客戶遇到之前就被攔下。",
     focus: "我們的專注領域：客戶支援 · 銷售 · 業務自動化 · 排程預約 · 生產力",
     findHeading: "我們查什麼",
     find: [
@@ -102,7 +102,7 @@ const copy: Record<
   },
   ko: {
     heading: "AI QA 리뷰",
-    lead: "AI는 작동합니다. 믿고 쓸 수 있을까요? 일반 기능 테스트가 놓치기 쉬운 AI 제품의 문제를 찾습니다.",
+    lead: "AI 제품을 출시하기 전, 독립 QA가 검수하고 최종 승인합니다. 일반 기능 테스트가 놓치기 쉬운 문제를 고객이 겪기 전에 먼저 찾아냅니다.",
     focus: "집중 분야: 고객 지원 · 영업 · 비즈니스 자동화 · 일정 및 예약 · 생산성",
     findHeading: "무엇을 확인하나요",
     find: [
