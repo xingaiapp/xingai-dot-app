@@ -17,6 +17,7 @@ const copy: Record<
     get: string[];
     funnelHeading: string;
     funnelBody: string;
+    freeCase: string;
     funnelBtn1: string;
     funnelBody2: string;
     funnelBtn2: string;
@@ -50,6 +51,8 @@ const copy: Record<
     funnelHeading: "Start with a fixed-scope review",
     funnelBody:
       "QA Review Sprint — $199. One site or one key flow, a written report with reproduction steps and a prioritized fix list, delivered in 5 business days.",
+    freeCase:
+      "Not sure yet? Your first test case is free. We run it, you see the result, and then you decide whether the full sprint makes sense.",
     funnelBtn1: "Book the $199 QA Review Sprint",
     funnelBody2: "Need the fix built too? Decision Page Sprint — $499 / $999.",
     funnelBtn2: "See the Decision Page Sprint",
@@ -85,6 +88,7 @@ const copy: Record<
     get: ["1 個 AI 功能、25 條測試案例", "附重現步驟和嚴重級別的報告", "30 分鐘講解", "14 天內複測一次"],
     funnelHeading: "先從固定範圍審查開始",
     funnelBody: "QA Review Sprint — $199。一個站或一個關鍵流程，交付帶重現步驟的書面報告＋優先級修復清單，5 個工作天交件。",
+    freeCase: "還在考慮？第一個測試案例免費先跑。我們跑完把結果給你看，你再決定要不要做完整的 Sprint。",
     funnelBtn1: "預約 $199 QA Review Sprint",
     funnelBody2: "連修復一起做？Decision Page Sprint — $499／$999。",
     funnelBtn2: "看 Decision Page Sprint",
@@ -115,6 +119,7 @@ const copy: Record<
     get: ["AI 기능 1개, 테스트 케이스 25개", "재현 단계와 심각도가 담긴 보고서", "30분 설명", "14일 이내 재테스트 1회"],
     funnelHeading: "고정 범위 리뷰부터 시작하세요",
     funnelBody: "QA Review Sprint — $199. 사이트 하나 또는 핵심 흐름 하나, 재현 단계가 담긴 보고서와 우선순위 수정 목록을 영업일 5일 안에 전달합니다.",
+    freeCase: "아직 결정하지 못하셨나요? 첫 번째 테스트 케이스는 무료로 실행해 드립니다. 결과를 먼저 확인하시고, 그다음 전체 스프린트 진행 여부를 결정하세요.",
     funnelBtn1: "$199 QA Review Sprint 예약하기",
     funnelBody2: "수정까지 맡기시겠어요? Decision Page Sprint — $499 / $999.",
     funnelBtn2: "Decision Page Sprint 보기",
@@ -184,6 +189,7 @@ export default function AiQaReviewPage() {
       <div className="panel">
         <h2 className="panel-heading">{c.funnelHeading}</h2>
         <p>{c.funnelBody}</p>
+        <p>{c.freeCase}</p>
         <p>
           <a
             className="cta"
