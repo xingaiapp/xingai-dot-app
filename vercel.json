@@ -6,6 +6,12 @@
   "github": {
     "silent": true
   },
+  "git": {
+    "deploymentEnabled": {
+      "*": false,
+      "main": true
+    }
+  },
   "redirects": [
     {
       "source": "/:path*",
