@@ -85,7 +85,7 @@ export const seriesGroups: SeriesGroup[] = [
           zh: "每晚 · 19:00（CT）· 2026 年 11 月 25 日至 12 月 24 日",
           ko: "매일 저녁 · 오후 7:00 (CT) · 2026년 11월 25일 – 12월 24일",
         },
-        status: "upcoming",
+        status: "completed",
       },
       {
         id: "los-cabos-with-love",
