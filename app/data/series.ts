@@ -17,6 +17,8 @@ export type SeriesCard = {
   pitch: LText;
   cadence: LText;
   status: SeriesStatus;
+  /** 16:9 cover: the series' own YouTube thumbnail or our own footage. Never AI or stock; omit if none. */
+  thumb?: string;
   pageUrl?: string;
   playlistUrl?: string;
 };
@@ -46,6 +48,7 @@ export const seriesGroups: SeriesGroup[] = [
     series: [
       {
         id: "100-days-of-morning-prayer",
+        thumb: "https://i.ytimg.com/vi/gadSMTFF-dE/maxresdefault.jpg",
         name: {
           en: "100 Days of Morning Prayer",
           zh: "100 Days of Morning Prayer《一百天晨禱》",
@@ -86,6 +89,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "los-cabos-with-love",
+        thumb: "/series/los-cabos-with-love.webp",
         name: {
           en: "Los Cabos, With Love",
           zh: "Los Cabos, With Love《帶著愛的洛斯卡沃斯》",
@@ -106,6 +110,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "my-los-cabos",
+        thumb: "/series/my-los-cabos.webp",
         name: {
           en: "My Los Cabos",
           zh: "My Los Cabos《我的洛斯卡沃斯》",
@@ -126,6 +131,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "highland-lakes-retreat",
+        thumb: "/series/highland-lakes-retreat.webp",
         name: {
           en: "Highland Lakes Camp Retreat",
           zh: "Highland Lakes Camp Retreat《營地退修會》",
@@ -146,6 +152,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "the-next-generation-sings",
+        thumb: "/series/the-next-generation-sings.webp",
         name: {
           en: "The Next Generation Sings",
           zh: "The Next Generation Sings《下一代在歌唱》",
@@ -166,6 +173,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "hong-kong-nights",
+        thumb: "https://i.ytimg.com/vi/Jya9XCsyuUc/maxresdefault.jpg",
         name: {
           en: "Hong Kong Nights",
           zh: "Hong Kong Nights《香港夜禱》",
@@ -186,6 +194,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "top-views-niagara",
+        thumb: "/series/top-views-niagara.webp",
         name: {
           en: "Top Views — Niagara Falls",
           zh: "Top Views《最佳觀景——尼亞加拉瀑布》",
@@ -206,6 +215,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "my-lord-holy",
+        thumb: "https://i.ytimg.com/vi/LjFRkfgBtxM/maxresdefault.jpg",
         name: {
           en: "My Lord, Holy",
           zh: "My Lord, Holy《我的主，聖潔》",
@@ -227,6 +237,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "my-hong-kong",
+        thumb: "/series/my-hong-kong.webp",
         name: {
           en: "My Hong Kong",
           zh: "My Hong Kong《我的香港》",
@@ -247,6 +258,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "my-macau",
+        thumb: "/series/my-macau.webp",
         name: {
           en: "My Macau",
           zh: "My Macau《我的澳門》",
@@ -300,6 +312,7 @@ export const seriesGroups: SeriesGroup[] = [
     series: [
       {
         id: "the-great-ramen-battle",
+        thumb: "https://i.ytimg.com/vi/3RgkuPv1FLM/maxresdefault.jpg",
         name: {
           en: "The Great Ramen Battle",
           zh: "The Great Ramen Battle《拉麵大戰》",
@@ -321,6 +334,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "popeyes-fried-chicken",
+        thumb: "https://i.ytimg.com/vi/9VF1MAmur3s/maxresdefault.jpg",
         name: {
           en: "Popeyes Fried Chicken — The Daily Box",
           zh: "Popeyes 炸雞——每日一盒",
@@ -342,6 +356,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "korean-barbecue",
+        thumb: "https://i.ytimg.com/vi/Y4Lj9-5Bc7M/maxresdefault.jpg",
         name: {
           en: "Korean Barbecue Nights",
           zh: "韓國烤肉之夜",
@@ -363,6 +378,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "moms-love-bento",
+        thumb: "https://i.ytimg.com/vi/nXrGye9JFJ8/maxresdefault.jpg",
         name: {
           en: "Mom's Love Bento",
           zh: "媽媽的愛心便當",
@@ -383,6 +399,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "my-simple-breakfast",
+        thumb: "https://i.ytimg.com/vi/WiWtxx22pgY/maxresdefault.jpg",
         name: {
           en: "My Simple Breakfast",
           zh: "我的簡單早餐",
@@ -404,6 +421,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "one-minute-breakfast",
+        thumb: "https://i.ytimg.com/vi/uvr5hCi0M9Y/maxresdefault.jpg",
         name: {
           en: "One Minute Breakfast",
           zh: "一分鐘早餐",
@@ -477,6 +495,7 @@ export const seriesGroups: SeriesGroup[] = [
     series: [
       {
         id: "why-i-own-it",
+        thumb: "https://i.ytimg.com/vi/Poj0lTc6IAc/maxresdefault.jpg",
         name: {
           en: "Why I Own It",
           zh: "我為什麼持有",
@@ -497,6 +516,7 @@ export const seriesGroups: SeriesGroup[] = [
       },
       {
         id: "wall-street-views-weekly",
+        thumb: "https://i.ytimg.com/vi/wAwbEQxns-s/maxresdefault.jpg",
         name: {
           en: "Wall Street Views — The Weekly",
           zh: "華爾街觀點周報",
