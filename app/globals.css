@@ -7507,11 +7507,24 @@ html[data-theme="dark"] .go-logo--dark {
   font-weight: 600;
 }
 
+.series-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.series-card__thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
 .series-card__body {
   display: flex;
   flex-direction: column;
   gap: 0.55rem;
-  height: 100%;
+  flex: 1;
   padding: 1.1rem 1.15rem 1.2rem;
 }
 

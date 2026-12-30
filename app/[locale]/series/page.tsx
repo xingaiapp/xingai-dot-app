@@ -64,6 +64,17 @@ export default function SeriesPage() {
           <ul className="app-cards app-cards--full">
             {group.series.map((s) => (
               <li key={s.id} className="app-card series-card">
+                {s.thumb ? (
+                  <img
+                    className="series-card__thumb"
+                    src={s.thumb}
+                    alt=""
+                    width={1280}
+                    height={720}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                ) : null}
                 <div className="series-card__body">
                   <div className="app-card-title-row">
                     <h3 className="app-card-name">{s.name[locale]}</h3>
