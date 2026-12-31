@@ -122,7 +122,7 @@ export function buildSiteGraph(apps: AppData[], locale: Locale, pageUrl: string)
         description,
         isPartOf: { "@id": `${siteUrl}/#website` },
         about: { "@id": `${siteUrl}/#org` },
-        primaryImageOfPage: absoluteAsset("/home-og.jpg"),
+        primaryImageOfPage: absoluteAsset("/home-og-v2.jpg"),
         inLanguage: faq.inLanguage,
       },
       faq,

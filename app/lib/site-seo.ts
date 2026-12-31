@@ -7,7 +7,7 @@ export const siteUrl =
 export const siteName = "XingAI";
 export const siteDomain = "xingai.app";
 
-export const defaultOgImage = "/home-og.jpg";
+export const defaultOgImage = "/home-og-v2.jpg";
 export const appsOgImage = "/apps-og.jpg";
 export const storyOgImage = "/story-og.jpg";
 
